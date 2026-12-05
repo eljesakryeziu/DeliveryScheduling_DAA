@@ -1,31 +1,29 @@
 import json
-from decimal import Decimal
-from pathlib import Path
+import argparse
+from .data import (
+    MASS_SCALE,
+    ROOT,
+    TIME_SCALE,
+    iter_opportunities,
+    load_candidates,
+    load_json,
+    scaled,
+)
+from .scoring import add_materials, empty_totals, minimum_mass
 
 from ortools.sat.python import cp_model
 
-TIME_SCALE = 1000
-MASS_SCALE = 1_000_000
 ONE_DAY = TIME_SCALE
 TIME_LIMIT_SECONDS = 60
 RANDOM_SEED = 42
 
 
-def load_json(path):
-    with path.open(encoding="utf-8") as file:
-        return json.load(file, parse_float=Decimal)
-
-
-def scaled(value, scale):
-    units = value * scale
-    if units != int(units):
-        raise ValueError(f"Vlera {value} nuk përshtatet me shkallën {scale}.")
-    return int(units)
-
-
-def main():
-    root = Path(__file__).resolve().parent.parent
-    data = load_json(root / "data" / "spoc" / "scheduling" / "candidates.txt")
+def main(argv=None):
+    argparse.ArgumentParser(
+        description="Optimize M_min with the saved fixed windows."
+    ).parse_args(argv)
+    root = ROOT
+    data = load_candidates()
     previous = load_json(root / "schedule_max_long.json")
 
     stations = sorted(
@@ -59,40 +57,34 @@ def main():
     choices = []
     upper_bound = 0
 
-    for asteroid, row in data.items():
-        asteroid_choices = []
-        largest_mass = 0
+    choices_by_asteroid = {asteroid: [] for asteroid in data}
+    max_mass_by_asteroid = dict.fromkeys(data, 0)
+    for asteroid, station, index, arrival, materials in iter_opportunities(data):
+        start, end = windows[station]
+        arrival_units = scaled(arrival, TIME_SCALE)
+        if not start <= arrival_units <= end:
+            continue
 
-        for station, candidates in row.items():
-            start, end = windows[station]
+        masses = tuple(scaled(amount, MASS_SCALE) for amount in materials)
+        chosen = model.new_bool_var(f"use_{asteroid}_{station}_{index}")
+        choices_by_asteroid[asteroid].append(chosen)
+        choices.append((chosen, asteroid, station, index, arrival_units, masses))
+        for material, mass in enumerate(masses):
+            mass_terms[station, material].append(mass * chosen)
+        max_mass_by_asteroid[asteroid] = max(
+            max_mass_by_asteroid[asteroid], max(masses)
+        )
 
-            for index, (arrival, *materials) in enumerate(candidates):
-                arrival_units = scaled(arrival, TIME_SCALE)
-                if not start <= arrival_units <= end:
-                    continue
-
-                masses = tuple(scaled(amount, MASS_SCALE) for amount in materials)
-                chosen = model.new_bool_var(f"use_{asteroid}_{station}_{index}")
-                asteroid_choices.append(chosen)
-                choices.append(
-                    (chosen, asteroid, station, index, arrival_units, masses)
-                )
-
-                for material, mass in enumerate(masses):
-                    mass_terms[station, material].append(mass * chosen)
-
-                largest_mass = max(largest_mass, max(masses))
-
+    for asteroid_choices in choices_by_asteroid.values():
         if asteroid_choices:
             model.add_at_most_one(asteroid_choices)
+    upper_bound = sum(max_mass_by_asteroid.values())
 
-        upper_bound += largest_mass
-
-    minimum_mass = model.new_int_var(0, upper_bound, "minimum_mass")
+    minimum_mass_var = model.new_int_var(0, upper_bound, "minimum_mass")
     for terms in mass_terms.values():
-        model.add(minimum_mass <= sum(terms))
+        model.add(minimum_mass_var <= sum(terms))
 
-    model.maximize(minimum_mass)
+    model.maximize(minimum_mass_var)
 
     # Orari ekzistues i jep solverit një pikënisje të vlefshme.
     previous_keys = {
@@ -103,7 +95,7 @@ def main():
         )
         for delivery in previous["deliveries"]
     }
-    hinted_totals = {station: [0, 0, 0] for station in stations}
+    hinted_totals = empty_totals(stations)
     matched_keys = set()
     hinted_asteroids = set()
 
@@ -120,17 +112,16 @@ def main():
 
             hinted_asteroids.add(asteroid)
             matched_keys.add(key)
-            for material, mass in enumerate(masses):
-                hinted_totals[station][material] += mass
+            add_materials(hinted_totals, station, masses)
 
     if matched_keys != previous_keys:
         raise ValueError(
             "Disa dërgesa të orarit të mëparshëm mungojnë brenda dritareve."
         )
 
-    starting_score = min(min(row) for row in hinted_totals.values())
-    model.add_hint(minimum_mass, starting_score)
-    model.add(minimum_mass >= starting_score)
+    starting_score = minimum_mass(hinted_totals)
+    model.add_hint(minimum_mass_var, starting_score)
+    model.add(minimum_mass_var >= starting_score)
 
     solver = cp_model.CpSolver()
     solver.parameters.num_search_workers = 1
@@ -156,7 +147,7 @@ def main():
     assigned = set()
     served = set()
     deliveries = []
-    totals = {station: [0, 0, 0] for station in stations}
+    totals = empty_totals(stations)
 
     for chosen, asteroid, station, index, arrival, masses in choices:
         if not solver.boolean_value(chosen):
@@ -169,8 +160,7 @@ def main():
         assigned.add(asteroid)
         served.add(station)
 
-        for material, mass in enumerate(masses):
-            totals[station][material] += mass
+        add_materials(totals, station, masses)
 
         deliveries.append(
             {
@@ -182,8 +172,8 @@ def main():
             }
         )
 
-    score_units = min(min(row) for row in totals.values())
-    if score_units != solver.value(minimum_mass):
+    score_units = minimum_mass(totals)
+    if score_units != solver.value(minimum_mass_var):
         raise RuntimeError("Pikët e rillogaritura nuk përputhen me objektivin.")
 
     score = score_units / MASS_SCALE

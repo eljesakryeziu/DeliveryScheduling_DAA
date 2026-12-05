@@ -1,7 +1,8 @@
-import json
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+
+from delivery.data import load_json
 
 
 def main():
@@ -27,7 +28,7 @@ def main():
         if not path.is_file():
             raise SystemExit(f"Nuk u gjet {filename} në dosjen kryesore të projektit.")
 
-        result = json.loads(path.read_text(encoding="utf-8"))
+        result = load_json(path, parse_float=float)
         labels.append(label)
         counts.append(len(result["deliveries"]))
         scores.append(result["score"])

@@ -5,11 +5,10 @@ import random
 from decimal import Decimal
 from pathlib import Path
 
-from fixed_optimizer import SEED, solve_fixed
-from validate_schedule import load_json, validate_schedule
+from .fixed_optimizer import SEED, solve_fixed
+from .data import ROOT, load_candidates, load_json
+from .validate import gap_summary, validate_schedule
 
-ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data" / "spoc" / "scheduling" / "candidates.txt"
 BASELINE = ROOT / "schedule_max_long.json"
 RUNS = ROOT / "runs"
 
@@ -78,9 +77,12 @@ def main():
         timeline()
         return
 
-    data = load_json(DATA)
+    data = load_candidates()
     if args.command == "verify":
-        describe(data, load_json(args.path), args.allow_overlap)
+        schedule = load_json(args.path)
+        describe(data, schedule, args.allow_overlap)
+        print(gap_summary(schedule, args.allow_overlap))
+        print("Të gjitha mbërritjet janë brenda horizontit 0–80 ditë.")
         print("Verifikimi lokal kaloi.")
         return
 

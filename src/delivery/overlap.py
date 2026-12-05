@@ -1,14 +1,12 @@
 import json
 from decimal import Decimal
-from pathlib import Path
+from .data import ROOT, load_candidates
+from .scoring import add_materials, empty_totals, minimum_mass
 
 
-def main():
-    root = Path(__file__).resolve().parent.parent
-    dataset_path = root / "data" / "spoc" / "scheduling" / "candidates.txt"
-
-    with dataset_path.open(encoding="utf-8") as file:
-        data = json.load(file, parse_float=Decimal)
+def main(output=None):
+    root = ROOT
+    data = load_candidates()
 
     stations = sorted(
         {station for row in data.values() for station in row},
@@ -17,7 +15,7 @@ def main():
     if len(data) != 340 or len(stations) != 12:
         raise ValueError("Priten 340 asteroidë dhe 12 stacione.")
 
-    totals = {station: [Decimal(0)] * 3 for station in stations}
+    totals = empty_totals(stations, Decimal(0))
     arrivals = {station: [] for station in stations}
     deliveries = []
 
@@ -50,8 +48,7 @@ def main():
 
         station, index, arrival, materials = min(options, key=priority)
 
-        for material_index, amount in enumerate(materials):
-            totals[station][material_index] += amount
+        add_materials(totals, station, materials)
 
         arrivals[station].append(arrival)
         deliveries.append(
@@ -73,7 +70,7 @@ def main():
         for station in stations
         if arrivals[station]
     ]
-    score = min(min(amounts) for amounts in totals.values())
+    score = minimum_mass(totals)
 
     result = {
         "overlap_allowed": True,
@@ -83,7 +80,7 @@ def main():
         "deliveries": deliveries,
     }
 
-    output = root / "schedule_340_overlap.json"
+    output = output or root / "schedule_340_overlap.json"
     output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
 
     print("Eksperiment me mbivendosje të lejuar")
