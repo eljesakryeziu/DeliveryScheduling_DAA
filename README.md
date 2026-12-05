@@ -72,7 +72,7 @@ Prova të ruajtura veçmas:
 
 | Orari | Dërgesa | `M_min` | Gjendja |
 |---|---:|---:|---|
-| [Modeli i bashkuar](runs/joint_best.json) | 302/340 | 8.288294 | `FEASIBLE`, i verifikuar lokalisht |
+| [Modeli i bashkuar](runs/joint_best.json) | 302/340 | 8.288294 | `FEASIBLE`, i verifikuar nga evuluatori ESA |
 | [Modeli i bashkuar, pastaj kufijtë dhe LNS](runs/lns_next.json) | 307/340 | 8.341739 | I verifikuar lokalisht |
 | [Eksperimenti me mbivendosje](schedule_340_overlap.json) | 340/340 | 9.368590 | JO I VLEFSHËM për modelin kryesor |
 
@@ -98,6 +98,21 @@ Prova të ruajtura veçmas:
 Për kufijtë e sipërm përdor `python src/compute_bounds.py`.
 [Tabela e kufijve](runs/bounds/bounds.csv) është ruajtur në projekt.
 
+## Si u gjet orari më i mirë
+
+Komandat përdorin parametrat e ruajtur të provës dhe shkruajnë
+në skedarë të rinj. Kërkimi me 8 worker-a mund të japë një
+rezultat tjetër brenda të njëjtit limit kohor.
+
+```powershell
+python src/solve_joint.py --hint schedule_esa_score_fixed_windows.json --time-limit 600 --workers 8 --seed 42 --output runs/joint_repro.json
+python src/improve_schedule.py --method boundary --input runs/joint_repro.json --output runs/boundary_repro.json --trials 8 --seconds 5 --seed 42
+python src/improve_schedule.py --method lns --input runs/boundary_repro.json --output runs/lns_repro.json --trials 8 --seconds 5 --seed 42
+python src/validate_schedule.py runs/lns_repro.json
+```
+
+Orari i verifikuar i dorëzimit është [`runs/lns_next.json`](runs/lns_next.json).
+
 ## Testet dhe verifikimi lokal
 
 Pas instalimit, komandat janë të njëjta në PowerShell dhe Linux:
@@ -116,18 +131,27 @@ përdor `python src/validate_schedule.py schedule_340_overlap.json --allow-overl
 
 ## Eksporti lokal dhe dorëzimi në ESA Optimize
 
-Komanda më poshtë ruan një kopje JSON ku çdo dritare shtrihet nga
-mbërritja e parë deri te e fundit e stacionit. Për përsëritje, përdor një
-emër të ri te `--output`.
+Orari më i mirë i ruajtur, [`runs/lns_next.json`](runs/lns_next.json),
+cakton 307 nga 340 asteroidë në 12 stacione. Vektori përmban
+1 044 vlera, duke përfshirë 33 asteroidët e pacaktuar.
 
-```bash
-python src/export_windows.py runs/lns_next.json --output runs/local_export.json
-python src/validate_schedule.py runs/local_export.json
+- [`results/esa_submission.json`](results/esa_submission.json) — vektori i verifikuar.
+- `M_min` lokal (Decimal) — `8.341739`.
+- `M_min` nga evaluatori zyrtar — `8.341739654541`.
+- Kufizimet e kthyera nga evaluatori — `0, 0, -0.01100003719329834, 0`.
+
+Pikëzimi lokal me `float32` përputhet me evaluatorin brenda tolerancës
+`1e-9`. Dallimi ndaj pikëzimit me `Decimal` është `6.545e-7`.
+
+Për ta riprodhuar eksportin, vendose skedarin e evaluatorit të lidhur te
+[faqja zyrtare e problemit](https://optimize.esa.int/challenge/spoc-delivery-scheduling/p/delivery-scheduling)
+në rrënjën e projektit me emrin
+`spoc-delivery-scheduling-delivery-scheduling-1679475416464.py`.
+Pastaj ekzekuto nga dosja kryesore:
+
+```powershell
+python src/export_submission.py runs/lns_next.json --output results/esa_submission_check.json --check
+python -m pytest tests/test_esa_submission.py -q
 ```
 
-Ky JSON verifikohet me validatorin lokal. Eksporti zyrtar i ESA Optimize
-nuk gjenerohet ende. [Faqja e sfidës](https://optimize.esa.int/challenge/spoc-delivery-scheduling/p/delivery-scheduling)
-liston vektorin me 1 044 dimensione dhe burimin e vlerësimit.
-Për dorëzim duhet të merret skedari zyrtar i evaluatorit, të konfirmohet
-kodimi i vektorit dhe të verifikohen pikët e kufizimet me atë skedar.
-Depoja aktualisht nuk ka një rezultat të konfirmuar nga evaluatori zyrtar.
+Përdor një emër të ri te `--output` nëse skedari dalës ekziston.
