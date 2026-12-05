@@ -1,0 +1,4 @@
+bound_type,upper_bound,best_feasible,absolute_gap,relative_gap_pct
+analytical_no_windows,11.887547,8.341739,3.545808,29.8279
+joint_lp_relaxation,11.879012,8.341739,3.537273,29.7775
+joint_cp_sat_bound,11.873931,8.341739,3.532192,29.7475

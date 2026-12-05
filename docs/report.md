@@ -1,8 +1,8 @@
 # Delivery Scheduling
 
 Lënda: Dizajn dhe Analizë e Algoritmeve  
-Studentja: [Emri dhe mbiemri]  
-Data: [Data e dorëzimit]
+Studentja: Eljesa Kryeziu  
+Data: 8.12.2026
 
 ## 1. Përshkrimi i problemit
 
@@ -49,33 +49,13 @@ Nga dosja kryesore e projektit:
 ```powershell
 python -m pip install ortools matplotlib
 python src/main.py
-python src/solve_esa_score.py
-python src/solve_340_overlap.py
+$env:PYTHONPATH = (Resolve-Path ./src).Path
+python -m delivery esa-score
+python -m delivery solve-340 --overlap
 python src/plot_results.py
 ```
 
-`solve_esa_score.py` lexon dritaret nga `schedule_max_long.json`, orari i ruajtur me 323 dërgesa, dhe shkruan `schedule_esa_score_fixed_windows.json`. `plot_results.py` lexon oraret e ruajtura dhe gjeneron grafikën krahasuese.
-
-## 6. Krahasim me të njëjtat dritare
-
-Komanda `python src/delivery.py benchmark --seconds 10` zgjedh nënbashkësi të njëpasnjëshme prej 100, 200 dhe 340 asteroidësh. Renditja e ID-ve përzihet një herë me seed 42. Në secilën madhësi, Greedy dhe CP-SAT marrin të njëjtët asteroidë dhe të njëjtat dritare. U mat koha e filtrimit dhe e optimizimit, pa leximin dhe shkrimin e skedarëve. CP-SAT përdori një worker dhe limit prej 10 sekondash për kërkimin.
-
-| Asteroidë | Metoda | Mundësi brenda dritareve | Dërgesa | M_min | Koha (s) | Statusi |
-|---:|---|---:|---:|---:|---:|---|
-| 100 | Greedy | 293 | 97 | 1.275779 | 0.005 | Heuristikë |
-| 100 | CP-SAT | 293 | 90 | 1.574070 | 0.057 | OPTIMAL |
-| 200 | Greedy | 587 | 191 | 2.901418 | 0.006 | Heuristikë |
-| 200 | CP-SAT | 587 | 189 | 3.674188 | 10.025 | FEASIBLE |
-| 340 | Greedy | 977 | 323 | 4.479184 | 0.015 | Heuristikë |
-| 340 | CP-SAT | 977 | 318 | 6.085146 | 10.045 | FEASIBLE |
-
-Greedy i cakton së pari asteroidët me më pak mundësi dhe u jep përparësi stacioneve me totalin minimal më të ulët. CP-SAT mori pikë më të larta në të tri provat. Vetëm për 100 asteroidë provoi optimalitetin; për 200 dhe 340 asteroidë dha kufijtë e sipërm 3.712814 dhe 6.118384. Matjet janë nga një ekzekutim për secilën madhësi dhe paraqiten në [skedarin e rezultateve](../runs/benchmark.json).
-
-Për numrin e dërgesave me këto dritare, vetëm 323 asteroidë kanë të paktën një mundësi të vlefshme. Edhe caktimi i nga një mundësie për secilin prej tyre është i realizueshëm, sepse modeli me dritare fikse nuk kufizon kapacitetin për stacion. Pra, 323 është maksimumi për këto dritare. Komanda `python src/delivery.py solve --method count --seconds 10` realizoi të 323 dërgesat dhe arriti 6.067645 pikë në 10.098 sekonda. Optimumi i pikëve për këtë numër dhe maksimumi i dërgesave për dritare të tjera mbeten të paprovuar.
-
-![Dritaret dhe mbërritjet për orarin me 319 dërgesa](../grafikat/orari_kohor.png)
-
-Verifikuesi kontrollon oraret e eksportuara. Kompleti automatik mbulon ndër të tjera indeksin e gabuar, asteroidin e përsëritur, mbërritjen jashtë dritares, pikët e pasakta dhe dy dritare me hapësirë të pamjaftueshme. Ekzekutohet me `python -m unittest discover -s tests -v`.
+`python -m delivery esa-score` lexon dritaret nga `schedule_max_long.json`, orari i ruajtur me 323 dërgesa, dhe shkruan `schedule_esa_score_fixed_windows.json`. `plot_results.py` lexon oraret e ruajtura dhe gjeneron grafikën krahasuese.
 
 ## Burimi
 

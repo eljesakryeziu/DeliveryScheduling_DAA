@@ -1,0 +1,57 @@
+{
+  "best_schedule": "lns_next.json",
+  "joint_run": "joint_best.json",
+  "station_count": 12,
+  "analytical_bounds_per_material": [
+    {
+      "material": 1,
+      "exact": "142650553/12000000",
+      "upper_bound": "11.887547"
+    },
+    {
+      "material": 2,
+      "exact": "47886631/4000000",
+      "upper_bound": "11.971658"
+    },
+    {
+      "material": 3,
+      "exact": "47832099/4000000",
+      "upper_bound": "11.958025"
+    }
+  ],
+  "lp": {
+    "status": "OPTIMAL",
+    "solver_version": "Glop solver v9.15.6755",
+    "primal_objective": 11.879011241118908,
+    "exact_dual_upper_bound": "1187901124111888586077745497548115064197/100000000000000000000000000000000000000",
+    "runtime_seconds": 6.496772400016198,
+    "variables": 14011,
+    "constraints": 28361,
+    "delivery_variables": 13920
+  },
+  "relative_gap_formula": "(upper_bound - best_feasible) / upper_bound * 100",
+  "bounds": [
+    {
+      "bound_type": "analytical_no_windows",
+      "upper_bound": "11.887547",
+      "best_feasible": "8.341739",
+      "absolute_gap": "3.545808",
+      "relative_gap_pct": "29.8279"
+    },
+    {
+      "bound_type": "joint_lp_relaxation",
+      "upper_bound": "11.879012",
+      "best_feasible": "8.341739",
+      "absolute_gap": "3.537273",
+      "relative_gap_pct": "29.7775"
+    },
+    {
+      "bound_type": "joint_cp_sat_bound",
+      "upper_bound": "11.873931",
+      "best_feasible": "8.341739",
+      "absolute_gap": "3.532192",
+      "relative_gap_pct": "29.7475"
+    }
+  ],
+  "relaxed_feasible_score_not_a_bound": "9.368590"
+}

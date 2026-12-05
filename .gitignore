@@ -7,3 +7,10 @@ __pycache__/
 
 
 .pytest_cache/
+
+/runs/experiments/*/trials/
+/runs/experiments/full/progress.log
+/runs/experiments/pilot/
+/grafikat/eksperiment_pilot/
+
+/runs/tight_windows/

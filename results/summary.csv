@@ -1,0 +1,4 @@
+method,solver_status,asteroid_count,delivery_count,score,score_upper_bound,runtime_seconds,solver_time_limit_seconds,seed,random_trials,ortools_version,validated_locally
+greedy,HEURISTIC,340,284,1.291848,,0.009554999996908009,,42,100,9.15.6755,True
+local_search,HEURISTIC,340,289,3.767548,,12.555335999990348,,42,100,9.15.6755,True
+cp_sat,OPTIMAL,340,274,3.767548,3.767548,0.04803539998829365,10.0,42,100,9.15.6755,True
