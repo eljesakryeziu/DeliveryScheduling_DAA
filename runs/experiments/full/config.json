@@ -1,0 +1,19 @@
+{
+  "kind": "full",
+  "seeds": [
+    7,
+    19,
+    42,
+    73,
+    101
+  ],
+  "budgets": [
+    30,
+    120,
+    600
+  ],
+  "workers": 1,
+  "ortools_version": "9.15.6755",
+  "dataset_sha256": "19efd9d40f28441a79d6a5fb89586f511f3843d4276470ea2549fe2f02d33543",
+  "hint_sha256": "5e1c912ea528354c0f3aa282bf02288a1d31be7f2ffdb4131f8b11ef142b5a84"
+}
