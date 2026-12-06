@@ -6,7 +6,7 @@
   "delivery_count": 274,
   "delivery_upper_bound_fixed_windows": 289,
   "eligible_opportunities": 909,
-  "runtime_seconds": 0.04803539998829365,
+  "runtime_seconds": 0.15987840000889264,
   "solver_time_limit_seconds": 10.0,
   "seed": 42,
   "minimum_gap_days": 1,

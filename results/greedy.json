@@ -3,7 +3,7 @@
   "solver_status": "HEURISTIC",
   "score": 1.291848,
   "score_upper_bound": null,
-  "runtime_seconds": 0.009554999996908009,
+  "runtime_seconds": 0.010529299994232133,
   "solver_time_limit_seconds": null,
   "seed": 42,
   "delivery_count": 284,

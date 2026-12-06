@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orari i dërgesave</title>
+<style>
+* { box-sizing: border-box; font-family: "Times New Roman", Times, serif; }
+body { margin: 0; background: white; color: #111; font-size: 17px; }
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+header { border-bottom: 2px solid #111; padding-bottom: 18px; margin-bottom: 24px; }
+h1 { margin: 0 0 8px; font-size: clamp(32px, 6vw, 52px); font-weight: normal; }
+header p { margin: 0; }
+select { display: block; margin-top: 6px; max-width: 100%; padding: 8px; background: white; color: #111; border: 1px solid; font-size: inherit; }
+.note { border-left: 3px solid #111; padding-left: 12px; }
+.totals { display: flex; flex-wrap: wrap; gap: 12px 28px; border-block: 1px solid #aaa; }
+.totals strong { font-size: 24px; }
+details { border-top: 1px solid #bbb; }
+details:last-child { border-bottom: 1px solid #bbb; }
+summary { cursor: pointer; padding: 10px 0; }
+summary span, summary strong { display: inline-block; margin-right: 12px; }
+summary span { min-width: 95px; }
+meter { width: 100px; vertical-align: middle; appearance: none; }
+meter::-webkit-meter-bar { background: #e5e5e5; border: 0; }
+meter::-webkit-meter-optimum-value { background: #171717; }
+meter::-moz-meter-bar { background: #171717; }
+table { border-collapse: collapse; width: min(100%, 480px); margin: 0 0 12px; }
+th, td { border-bottom: 1px solid #ddd; padding: 5px 12px; text-align: left; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Orari i dërgesave</h1>
+    <p>Planifikimi i dërgesave të asteroidëve në 12 stacione</p>
+  </header>
+  <label for="schedule">Zgjedh orarin</label>
+  <select id="schedule">
+    <option value="official">307 dërgesa · Verifikuar nga ESA</option>
+    <option value="experiment">340 dërgesa · Eksperiment me mbivendosje</option>
+  </select>
+  <section id="official">{{official}}</section>
+  <section id="experiment" hidden>{{experiment}}</section>
+</main>
+<script>
+const schedule = document.getElementById("schedule");
+function showSchedule() {
+  document.getElementById("official").hidden = schedule.value !== "official";
+  document.getElementById("experiment").hidden = schedule.value !== "experiment";
+}
+schedule.addEventListener("change", showSchedule);
+showSchedule();
+</script>
+</body>
+</html>
+

@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orari i dërgesave</title>
+<style>
+* { box-sizing: border-box; font-family: "Times New Roman", Times, serif; }
+body { margin: 0; background: white; color: #111; font-size: 17px; }
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+header { border-bottom: 2px solid #111; padding-bottom: 18px; margin-bottom: 24px; }
+h1 { margin: 0 0 8px; font-size: clamp(32px, 6vw, 52px); font-weight: normal; }
+header p { margin: 0; }
+select { display: block; margin-top: 6px; max-width: 100%; padding: 8px; background: white; color: #111; border: 1px solid; font-size: inherit; }
+.note { border-left: 3px solid #111; padding-left: 12px; }
+.totals { display: flex; flex-wrap: wrap; gap: 12px 28px; border-block: 1px solid #aaa; }
+.totals strong { font-size: 24px; }
+details { border-top: 1px solid #bbb; }
+details:last-child { border-bottom: 1px solid #bbb; }
+summary { cursor: pointer; padding: 10px 0; }
+summary span, summary strong { display: inline-block; margin-right: 12px; }
+summary span { min-width: 95px; }
+meter { width: 100px; vertical-align: middle; appearance: none; }
+meter::-webkit-meter-bar { background: #e5e5e5; border: 0; }
+meter::-webkit-meter-optimum-value { background: #171717; }
+meter::-moz-meter-bar { background: #171717; }
+table { border-collapse: collapse; width: min(100%, 480px); margin: 0 0 12px; }
+th, td { border-bottom: 1px solid #ddd; padding: 5px 12px; text-align: left; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Orari i dërgesave</h1>
+    <p>Planifikimi i dërgesave të asteroidëve në 12 stacione</p>
+  </header>
+  <label for="schedule">Zgjedh orarin</label>
+  <select id="schedule">
+    <option value="official">307 dërgesa · Verifikuar nga ESA</option>
+    <option value="experiment">340 dërgesa · Eksperiment me mbivendosje</option>
+  </select>
+  <section id="official">
+    <h2>Orari i verifikuar nga ESA</h2>
+    <p class="note">Ky orar kaloi kontrollin zyrtar. Pikëzimi zyrtar është 8.341739654541.</p>
+    <div class="totals">
+      <p><strong>307/340</strong> asteroidë të caktuar</p>
+      <p><strong>12/12</strong> stacione</p>
+      <p><strong>8.341739</strong> M<sub>min</sub></p>
+    </div>
+    <h3>Dërgesat sipas stacionit</h3>
+    <p>Kohët janë në ditë nga fillimi i planifikimit. Hape një stacion për listën e asteroidëve.</p>
+    
+        <details>
+          <summary>
+            <strong>Stacioni 1</strong>
+            <span>26 asteroidë</span>
+            <span>55.871–59.570 ditë</span>
+            <meter min="0" max="33"
+                   value="26" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>90</td><td>55.871</td></tr><tr><td>65</td><td>56.043</td></tr><tr><td>214</td><td>56.512</td></tr><tr><td>79</td><td>56.648</td></tr><tr><td>56</td><td>56.857</td></tr><tr><td>58</td><td>56.919</td></tr><tr><td>213</td><td>57.116</td></tr><tr><td>152</td><td>57.239</td></tr><tr><td>258</td><td>57.350</td></tr><tr><td>5</td><td>58.066</td></tr><tr><td>147</td><td>58.078</td></tr><tr><td>165</td><td>58.078</td></tr><tr><td>48</td><td>58.115</td></tr><tr><td>286</td><td>58.263</td></tr><tr><td>189</td><td>58.361</td></tr><tr><td>220</td><td>58.386</td></tr><tr><td>314</td><td>58.497</td></tr><tr><td>85</td><td>58.571</td></tr><tr><td>133</td><td>58.633</td></tr><tr><td>260</td><td>59.015</td></tr><tr><td>231</td><td>59.138</td></tr><tr><td>288</td><td>59.188</td></tr><tr><td>338</td><td>59.274</td></tr><tr><td>209</td><td>59.286</td></tr><tr><td>2</td><td>59.570</td></tr><tr><td>211</td><td>59.570</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 2</strong>
+            <span>19 asteroidë</span>
+            <span>2.360–21.718 ditë</span>
+            <meter min="0" max="33"
+                   value="19" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>311</td><td>2.360</td></tr><tr><td>138</td><td>3.026</td></tr><tr><td>28</td><td>4.838</td></tr><tr><td>333</td><td>7.206</td></tr><tr><td>320</td><td>8.488</td></tr><tr><td>137</td><td>13.506</td></tr><tr><td>146</td><td>15.849</td></tr><tr><td>76</td><td>17.082</td></tr><tr><td>330</td><td>17.156</td></tr><tr><td>177</td><td>17.476</td></tr><tr><td>225</td><td>18.290</td></tr><tr><td>61</td><td>19.671</td></tr><tr><td>318</td><td>19.708</td></tr><tr><td>42</td><td>21.249</td></tr><tr><td>83</td><td>21.311</td></tr><tr><td>62</td><td>21.348</td></tr><tr><td>221</td><td>21.446</td></tr><tr><td>236</td><td>21.668</td></tr><tr><td>82</td><td>21.718</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 3</strong>
+            <span>23 asteroidë</span>
+            <span>38.326–43.196 ditë</span>
+            <meter min="0" max="33"
+                   value="23" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>226</td><td>38.326</td></tr><tr><td>274</td><td>38.363</td></tr><tr><td>264</td><td>38.844</td></tr><tr><td>265</td><td>38.992</td></tr><tr><td>313</td><td>39.818</td></tr><tr><td>130</td><td>40.003</td></tr><tr><td>197</td><td>40.212</td></tr><tr><td>282</td><td>40.545</td></tr><tr><td>75</td><td>40.816</td></tr><tr><td>245</td><td>41.051</td></tr><tr><td>326</td><td>41.051</td></tr><tr><td>278</td><td>41.174</td></tr><tr><td>296</td><td>41.186</td></tr><tr><td>44</td><td>41.211</td></tr><tr><td>180</td><td>41.433</td></tr><tr><td>27</td><td>41.778</td></tr><tr><td>164</td><td>41.803</td></tr><tr><td>7</td><td>41.889</td></tr><tr><td>154</td><td>42.025</td></tr><tr><td>70</td><td>42.469</td></tr><tr><td>45</td><td>42.506</td></tr><tr><td>6</td><td>43.048</td></tr><tr><td>21</td><td>43.196</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 4</strong>
+            <span>20 asteroidë</span>
+            <span>23.789–29.189 ditë</span>
+            <meter min="0" max="33"
+                   value="20" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>37</td><td>23.789</td></tr><tr><td>39</td><td>24.270</td></tr><tr><td>322</td><td>24.788</td></tr><tr><td>36</td><td>25.811</td></tr><tr><td>195</td><td>25.996</td></tr><tr><td>43</td><td>26.045</td></tr><tr><td>22</td><td>26.329</td></tr><tr><td>339</td><td>26.637</td></tr><tr><td>63</td><td>26.699</td></tr><tr><td>323</td><td>26.995</td></tr><tr><td>334</td><td>27.217</td></tr><tr><td>255</td><td>28.030</td></tr><tr><td>290</td><td>28.215</td></tr><tr><td>69</td><td>28.265</td></tr><tr><td>13</td><td>28.400</td></tr><tr><td>223</td><td>28.450</td></tr><tr><td>188</td><td>28.881</td></tr><tr><td>88</td><td>28.980</td></tr><tr><td>337</td><td>29.005</td></tr><tr><td>247</td><td>29.189</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 5</strong>
+            <span>32 asteroidë</span>
+            <span>69.273–72.442 ditë</span>
+            <meter min="0" max="33"
+                   value="32" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>1</td><td>69.273</td></tr><tr><td>307</td><td>69.372</td></tr><tr><td>284</td><td>69.421</td></tr><tr><td>18</td><td>69.594</td></tr><tr><td>248</td><td>69.643</td></tr><tr><td>145</td><td>69.717</td></tr><tr><td>34</td><td>69.816</td></tr><tr><td>171</td><td>69.853</td></tr><tr><td>77</td><td>69.939</td></tr><tr><td>243</td><td>70.358</td></tr><tr><td>238</td><td>70.383</td></tr><tr><td>10</td><td>70.482</td></tr><tr><td>294</td><td>70.518</td></tr><tr><td>47</td><td>70.531</td></tr><tr><td>198</td><td>70.703</td></tr><tr><td>191</td><td>70.728</td></tr><tr><td>299</td><td>70.740</td></tr><tr><td>141</td><td>70.777</td></tr><tr><td>166</td><td>70.975</td></tr><tr><td>53</td><td>71.036</td></tr><tr><td>206</td><td>71.049</td></tr><tr><td>38</td><td>71.135</td></tr><tr><td>161</td><td>71.172</td></tr><tr><td>17</td><td>71.209</td></tr><tr><td>160</td><td>71.246</td></tr><tr><td>29</td><td>71.308</td></tr><tr><td>272</td><td>71.394</td></tr><tr><td>128</td><td>71.567</td></tr><tr><td>176</td><td>71.616</td></tr><tr><td>135</td><td>71.801</td></tr><tr><td>336</td><td>72.343</td></tr><tr><td>127</td><td>72.442</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 6</strong>
+            <span>25 asteroidë</span>
+            <span>44.676–48.510 ditë</span>
+            <meter min="0" max="33"
+                   value="25" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>167</td><td>44.676</td></tr><tr><td>262</td><td>45.366</td></tr><tr><td>87</td><td>46.254</td></tr><tr><td>216</td><td>46.550</td></tr><tr><td>30</td><td>46.587</td></tr><tr><td>41</td><td>46.624</td></tr><tr><td>301</td><td>47.018</td></tr><tr><td>49</td><td>47.030</td></tr><tr><td>317</td><td>47.166</td></tr><tr><td>187</td><td>47.215</td></tr><tr><td>151</td><td>47.536</td></tr><tr><td>162</td><td>47.561</td></tr><tr><td>291</td><td>47.721</td></tr><tr><td>340</td><td>47.721</td></tr><tr><td>52</td><td>47.758</td></tr><tr><td>254</td><td>47.820</td></tr><tr><td>203</td><td>47.832</td></tr><tr><td>59</td><td>47.980</td></tr><tr><td>208</td><td>48.128</td></tr><tr><td>23</td><td>48.239</td></tr><tr><td>224</td><td>48.288</td></tr><tr><td>230</td><td>48.288</td></tr><tr><td>310</td><td>48.424</td></tr><tr><td>234</td><td>48.461</td></tr><tr><td>183</td><td>48.510</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 7</strong>
+            <span>27 asteroidë</span>
+            <span>60.605–64.304 ditë</span>
+            <meter min="0" max="33"
+                   value="27" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>84</td><td>60.605</td></tr><tr><td>185</td><td>60.605</td></tr><tr><td>205</td><td>60.642</td></tr><tr><td>273</td><td>60.716</td></tr><tr><td>144</td><td>60.778</td></tr><tr><td>252</td><td>60.852</td></tr><tr><td>46</td><td>60.901</td></tr><tr><td>11</td><td>60.951</td></tr><tr><td>217</td><td>60.951</td></tr><tr><td>289</td><td>60.988</td></tr><tr><td>68</td><td>61.099</td></tr><tr><td>199</td><td>61.099</td></tr><tr><td>207</td><td>61.123</td></tr><tr><td>303</td><td>61.210</td></tr><tr><td>153</td><td>61.333</td></tr><tr><td>67</td><td>61.530</td></tr><tr><td>8</td><td>61.629</td></tr><tr><td>72</td><td>61.690</td></tr><tr><td>251</td><td>61.740</td></tr><tr><td>148</td><td>61.752</td></tr><tr><td>74</td><td>61.888</td></tr><tr><td>241</td><td>62.628</td></tr><tr><td>237</td><td>62.751</td></tr><tr><td>240</td><td>63.084</td></tr><tr><td>253</td><td>63.787</td></tr><tr><td>304</td><td>63.836</td></tr><tr><td>89</td><td>64.304</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 8</strong>
+            <span>33 asteroidë</span>
+            <span>73.453–77.201 ditë</span>
+            <meter min="0" max="33"
+                   value="33" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>105</td><td>73.453</td></tr><tr><td>256</td><td>73.552</td></tr><tr><td>104</td><td>73.675</td></tr><tr><td>156</td><td>74.168</td></tr><tr><td>150</td><td>74.279</td></tr><tr><td>168</td><td>74.365</td></tr><tr><td>279</td><td>74.686</td></tr><tr><td>103</td><td>74.698</td></tr><tr><td>101</td><td>74.785</td></tr><tr><td>102</td><td>74.970</td></tr><tr><td>233</td><td>74.994</td></tr><tr><td>242</td><td>75.006</td></tr><tr><td>100</td><td>75.031</td></tr><tr><td>143</td><td>75.265</td></tr><tr><td>99</td><td>75.389</td></tr><tr><td>249</td><td>75.438</td></tr><tr><td>292</td><td>75.512</td></tr><tr><td>129</td><td>75.524</td></tr><tr><td>98</td><td>75.561</td></tr><tr><td>257</td><td>75.598</td></tr><tr><td>229</td><td>75.635</td></tr><tr><td>232</td><td>75.660</td></tr><tr><td>201</td><td>75.845</td></tr><tr><td>86</td><td>75.944</td></tr><tr><td>305</td><td>76.301</td></tr><tr><td>93</td><td>76.400</td></tr><tr><td>78</td><td>76.535</td></tr><tr><td>94</td><td>76.560</td></tr><tr><td>96</td><td>76.572</td></tr><tr><td>97</td><td>76.634</td></tr><tr><td>308</td><td>76.955</td></tr><tr><td>95</td><td>77.152</td></tr><tr><td>298</td><td>77.201</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 9</strong>
+            <span>21 asteroidë</span>
+            <span>53.047–54.786 ditë</span>
+            <meter min="0" max="33"
+                   value="21" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>33</td><td>53.047</td></tr><tr><td>222</td><td>53.121</td></tr><tr><td>66</td><td>53.257</td></tr><tr><td>26</td><td>53.294</td></tr><tr><td>186</td><td>53.356</td></tr><tr><td>14</td><td>53.467</td></tr><tr><td>196</td><td>53.799</td></tr><tr><td>212</td><td>53.873</td></tr><tr><td>193</td><td>53.960</td></tr><tr><td>266</td><td>54.021</td></tr><tr><td>35</td><td>54.034</td></tr><tr><td>31</td><td>54.169</td></tr><tr><td>263</td><td>54.194</td></tr><tr><td>244</td><td>54.231</td></tr><tr><td>9</td><td>54.268</td></tr><tr><td>268</td><td>54.280</td></tr><tr><td>202</td><td>54.527</td></tr><tr><td>297</td><td>54.663</td></tr><tr><td>316</td><td>54.675</td></tr><tr><td>80</td><td>54.724</td></tr><tr><td>312</td><td>54.786</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 10</strong>
+            <span>21 asteroidë</span>
+            <span>30.484–37.167 ditë</span>
+            <meter min="0" max="33"
+                   value="21" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>25</td><td>30.484</td></tr><tr><td>91</td><td>32.223</td></tr><tr><td>328</td><td>32.395</td></tr><tr><td>287</td><td>32.580</td></tr><tr><td>293</td><td>32.703</td></tr><tr><td>315</td><td>32.925</td></tr><tr><td>235</td><td>33.394</td></tr><tr><td>142</td><td>34.134</td></tr><tr><td>174</td><td>34.701</td></tr><tr><td>321</td><td>34.910</td></tr><tr><td>192</td><td>35.219</td></tr><tr><td>60</td><td>35.626</td></tr><tr><td>158</td><td>35.675</td></tr><tr><td>81</td><td>35.995</td></tr><tr><td>219</td><td>36.032</td></tr><tr><td>239</td><td>36.205</td></tr><tr><td>155</td><td>36.328</td></tr><tr><td>309</td><td>36.711</td></tr><tr><td>194</td><td>37.068</td></tr><tr><td>325</td><td>37.117</td></tr><tr><td>271</td><td>37.167</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 11</strong>
+            <span>33 asteroidë</span>
+            <span>65.328–68.028 ditë</span>
+            <meter min="0" max="33"
+                   value="33" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>3</td><td>65.328</td></tr><tr><td>218</td><td>65.439</td></tr><tr><td>200</td><td>65.500</td></tr><tr><td>163</td><td>65.796</td></tr><tr><td>73</td><td>65.895</td></tr><tr><td>4</td><td>65.944</td></tr><tr><td>126</td><td>65.957</td></tr><tr><td>117</td><td>66.006</td></tr><tr><td>134</td><td>66.018</td></tr><tr><td>300</td><td>66.030</td></tr><tr><td>210</td><td>66.141</td></tr><tr><td>204</td><td>66.191</td></tr><tr><td>275</td><td>66.351</td></tr><tr><td>306</td><td>66.351</td></tr><tr><td>157</td><td>66.437</td></tr><tr><td>170</td><td>66.561</td></tr><tr><td>276</td><td>66.561</td></tr><tr><td>277</td><td>66.733</td></tr><tr><td>327</td><td>66.758</td></tr><tr><td>71</td><td>66.820</td></tr><tr><td>228</td><td>66.820</td></tr><tr><td>114</td><td>66.918</td></tr><tr><td>283</td><td>67.029</td></tr><tr><td>182</td><td>67.066</td></tr><tr><td>140</td><td>67.214</td></tr><tr><td>190</td><td>67.448</td></tr><tr><td>24</td><td>67.535</td></tr><tr><td>159</td><td>67.559</td></tr><tr><td>139</td><td>67.646</td></tr><tr><td>119</td><td>67.929</td></tr><tr><td>285</td><td>68.003</td></tr><tr><td>57</td><td>68.028</td></tr><tr><td>184</td><td>68.028</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 12</strong>
+            <span>27 asteroidë</span>
+            <span>49.681–52.036 ditë</span>
+            <meter min="0" max="33"
+                   value="27" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>64</td><td>49.681</td></tr><tr><td>173</td><td>49.755</td></tr><tr><td>12</td><td>49.792</td></tr><tr><td>269</td><td>49.940</td></tr><tr><td>169</td><td>50.187</td></tr><tr><td>50</td><td>50.236</td></tr><tr><td>32</td><td>50.409</td></tr><tr><td>175</td><td>50.606</td></tr><tr><td>19</td><td>50.816</td></tr><tr><td>40</td><td>50.840</td></tr><tr><td>215</td><td>50.877</td></tr><tr><td>51</td><td>50.914</td></tr><tr><td>270</td><td>50.976</td></tr><tr><td>319</td><td>51.223</td></tr><tr><td>227</td><td>51.321</td></tr><tr><td>335</td><td>51.334</td></tr><tr><td>281</td><td>51.408</td></tr><tr><td>20</td><td>51.494</td></tr><tr><td>179</td><td>51.506</td></tr><tr><td>181</td><td>51.518</td></tr><tr><td>246</td><td>51.543</td></tr><tr><td>250</td><td>51.555</td></tr><tr><td>332</td><td>51.642</td></tr><tr><td>54</td><td>51.913</td></tr><tr><td>331</td><td>51.938</td></tr><tr><td>329</td><td>52.024</td></tr><tr><td>280</td><td>52.036</td></tr></tbody>
+          </table>
+        </details></section>
+  <section id="experiment" hidden>
+    <h2>Orari eksperimental</h2>
+    <p class="note">Ky variant lejon mbivendosjen e dritareve dhe është i pavlefshëm për dorëzim në ESA.</p>
+    <div class="totals">
+      <p><strong>340/340</strong> asteroidë të caktuar</p>
+      <p><strong>12/12</strong> stacione</p>
+      <p><strong>9.368590</strong> M<sub>min</sub></p>
+    </div>
+    <h3>Dërgesat sipas stacionit</h3>
+    <p>Kohët janë në ditë nga fillimi i planifikimit. Hape një stacion për listën e asteroidëve.</p>
+    
+        <details>
+          <summary>
+            <strong>Stacioni 1</strong>
+            <span>34 asteroidë</span>
+            <span>8.796–76.918 ditë</span>
+            <meter min="0" max="34"
+                   value="34" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>333</td><td>8.796</td></tr><tr><td>178</td><td>26.896</td></tr><tr><td>41</td><td>30.213</td></tr><tr><td>13</td><td>31.766</td></tr><tr><td>88</td><td>31.902</td></tr><tr><td>286</td><td>36.008</td></tr><tr><td>152</td><td>36.526</td></tr><tr><td>67</td><td>44.577</td></tr><tr><td>319</td><td>50.125</td></tr><tr><td>54</td><td>50.828</td></tr><tr><td>29</td><td>51.691</td></tr><tr><td>151</td><td>51.925</td></tr><tr><td>317</td><td>52.024</td></tr><tr><td>274</td><td>52.221</td></tr><tr><td>81</td><td>56.265</td></tr><tr><td>158</td><td>56.339</td></tr><tr><td>241</td><td>57.683</td></tr><tr><td>231</td><td>59.138</td></tr><tr><td>209</td><td>59.286</td></tr><tr><td>142</td><td>60.236</td></tr><tr><td>301</td><td>63.750</td></tr><tr><td>188</td><td>66.043</td></tr><tr><td>259</td><td>66.709</td></tr><tr><td>205</td><td>66.869</td></tr><tr><td>240</td><td>67.744</td></tr><tr><td>221</td><td>68.632</td></tr><tr><td>12</td><td>69.877</td></tr><tr><td>242</td><td>69.902</td></tr><tr><td>120</td><td>75.956</td></tr><tr><td>117</td><td>76.005</td></tr><tr><td>125</td><td>76.067</td></tr><tr><td>115</td><td>76.190</td></tr><tr><td>121</td><td>76.424</td></tr><tr><td>116</td><td>76.918</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 2</strong>
+            <span>30 asteroidë</span>
+            <span>4.296–76.498 ditë</span>
+            <meter min="0" max="34"
+                   value="30" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>37</td><td>4.296</td></tr><tr><td>174</td><td>19.609</td></tr><tr><td>325</td><td>32.864</td></tr><tr><td>83</td><td>33.714</td></tr><tr><td>297</td><td>38.165</td></tr><tr><td>66</td><td>38.437</td></tr><tr><td>7</td><td>42.949</td></tr><tr><td>154</td><td>42.949</td></tr><tr><td>74</td><td>43.554</td></tr><tr><td>50</td><td>48.005</td></tr><tr><td>20</td><td>49.694</td></tr><tr><td>162</td><td>51.568</td></tr><tr><td>238</td><td>62.295</td></tr><tr><td>47</td><td>62.652</td></tr><tr><td>311</td><td>64.736</td></tr><tr><td>192</td><td>67.806</td></tr><tr><td>255</td><td>68.718</td></tr><tr><td>220</td><td>69.273</td></tr><tr><td>232</td><td>70.235</td></tr><tr><td>338</td><td>70.827</td></tr><tr><td>145</td><td>72.319</td></tr><tr><td>248</td><td>72.467</td></tr><tr><td>206</td><td>73.946</td></tr><tr><td>22</td><td>74.131</td></tr><tr><td>123</td><td>75.561</td></tr><tr><td>124</td><td>75.746</td></tr><tr><td>114</td><td>76.338</td></tr><tr><td>146</td><td>76.350</td></tr><tr><td>277</td><td>76.387</td></tr><tr><td>237</td><td>76.498</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 3</strong>
+            <span>29 asteroidë</span>
+            <span>14.924–76.412 ditë</span>
+            <meter min="0" max="34"
+                   value="29" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>334</td><td>14.924</td></tr><tr><td>14</td><td>24.677</td></tr><tr><td>87</td><td>28.154</td></tr><tr><td>185</td><td>30.164</td></tr><tr><td>312</td><td>36.427</td></tr><tr><td>326</td><td>41.051</td></tr><tr><td>49</td><td>50.298</td></tr><tr><td>57</td><td>52.123</td></tr><tr><td>199</td><td>53.183</td></tr><tr><td>219</td><td>54.515</td></tr><tr><td>236</td><td>56.204</td></tr><tr><td>32</td><td>58.386</td></tr><tr><td>280</td><td>59.804</td></tr><tr><td>254</td><td>60.347</td></tr><tr><td>300</td><td>62.171</td></tr><tr><td>71</td><td>62.800</td></tr><tr><td>90</td><td>65.599</td></tr><tr><td>284</td><td>71.591</td></tr><tr><td>198</td><td>72.454</td></tr><tr><td>161</td><td>73.021</td></tr><tr><td>160</td><td>73.071</td></tr><tr><td>272</td><td>73.589</td></tr><tr><td>135</td><td>73.675</td></tr><tr><td>122</td><td>74.612</td></tr><tr><td>170</td><td>74.637</td></tr><tr><td>228</td><td>75.228</td></tr><tr><td>112</td><td>75.438</td></tr><tr><td>113</td><td>75.537</td></tr><tr><td>5</td><td>76.412</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 4</strong>
+            <span>30 asteroidë</span>
+            <span>15.799–76.264 ditë</span>
+            <meter min="0" max="34"
+                   value="30" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>235</td><td>15.799</td></tr><tr><td>318</td><td>17.094</td></tr><tr><td>11</td><td>21.323</td></tr><tr><td>282</td><td>39.386</td></tr><tr><td>75</td><td>39.707</td></tr><tr><td>164</td><td>40.681</td></tr><tr><td>21</td><td>42.234</td></tr><tr><td>73</td><td>43.578</td></tr><tr><td>48</td><td>55.143</td></tr><tr><td>147</td><td>55.415</td></tr><tr><td>59</td><td>60.926</td></tr><tr><td>134</td><td>61.222</td></tr><tr><td>256</td><td>67.214</td></tr><tr><td>281</td><td>68.287</td></tr><tr><td>257</td><td>69.064</td></tr><tr><td>201</td><td>69.101</td></tr><tr><td>202</td><td>70.666</td></tr><tr><td>31</td><td>71.332</td></tr><tr><td>275</td><td>71.517</td></tr><tr><td>263</td><td>71.554</td></tr><tr><td>118</td><td>73.848</td></tr><tr><td>184</td><td>74.205</td></tr><tr><td>111</td><td>74.575</td></tr><tr><td>302</td><td>74.748</td></tr><tr><td>217</td><td>74.920</td></tr><tr><td>258</td><td>75.265</td></tr><tr><td>328</td><td>75.685</td></tr><tr><td>109</td><td>76.079</td></tr><tr><td>108</td><td>76.104</td></tr><tr><td>107</td><td>76.264</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 5</strong>
+            <span>23 asteroidë</span>
+            <span>23.247–77.238 ditë</span>
+            <meter min="0" max="34"
+                   value="23" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>39</td><td>23.247</td></tr><tr><td>26</td><td>23.345</td></tr><tr><td>322</td><td>23.740</td></tr><tr><td>197</td><td>27.550</td></tr><tr><td>153</td><td>28.524</td></tr><tr><td>190</td><td>30.755</td></tr><tr><td>78</td><td>33.542</td></tr><tr><td>215</td><td>33.986</td></tr><tr><td>290</td><td>39.855</td></tr><tr><td>72</td><td>50.766</td></tr><tr><td>314</td><td>53.812</td></tr><tr><td>233</td><td>55.069</td></tr><tr><td>273</td><td>62.529</td></tr><tr><td>253</td><td>65.858</td></tr><tr><td>1</td><td>69.273</td></tr><tr><td>53</td><td>71.036</td></tr><tr><td>332</td><td>71.862</td></tr><tr><td>306</td><td>72.910</td></tr><tr><td>179</td><td>76.202</td></tr><tr><td>63</td><td>76.560</td></tr><tr><td>104</td><td>76.819</td></tr><tr><td>106</td><td>76.905</td></tr><tr><td>105</td><td>77.238</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 6</strong>
+            <span>23 asteroidë</span>
+            <span>35.675–77.374 ditë</span>
+            <meter min="0" max="34"
+                   value="23" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>264</td><td>35.675</td></tr><tr><td>58</td><td>38.733</td></tr><tr><td>183</td><td>48.510</td></tr><tr><td>214</td><td>51.358</td></tr><tr><td>279</td><td>54.872</td></tr><tr><td>82</td><td>55.316</td></tr><tr><td>4</td><td>58.559</td></tr><tr><td>157</td><td>60.001</td></tr><tr><td>276</td><td>60.137</td></tr><tr><td>339</td><td>64.267</td></tr><tr><td>229</td><td>65.796</td></tr><tr><td>42</td><td>65.809</td></tr><tr><td>309</td><td>66.413</td></tr><tr><td>69</td><td>68.583</td></tr><tr><td>293</td><td>69.125</td></tr><tr><td>195</td><td>69.729</td></tr><tr><td>327</td><td>71.739</td></tr><tr><td>110</td><td>72.824</td></tr><tr><td>27</td><td>73.761</td></tr><tr><td>101</td><td>76.683</td></tr><tr><td>100</td><td>76.819</td></tr><tr><td>102</td><td>77.041</td></tr><tr><td>249</td><td>77.374</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 7</strong>
+            <span>33 asteroidë</span>
+            <span>34.269–76.905 ditë</span>
+            <meter min="0" max="34"
+                   value="33" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>17</td><td>34.269</td></tr><tr><td>91</td><td>35.354</td></tr><tr><td>9</td><td>35.626</td></tr><tr><td>239</td><td>39.398</td></tr><tr><td>79</td><td>39.509</td></tr><tr><td>266</td><td>44.651</td></tr><tr><td>340</td><td>46.377</td></tr><tr><td>208</td><td>46.957</td></tr><tr><td>141</td><td>48.855</td></tr><tr><td>55</td><td>49.768</td></tr><tr><td>305</td><td>54.515</td></tr><tr><td>173</td><td>54.601</td></tr><tr><td>35</td><td>56.080</td></tr><tr><td>224</td><td>57.868</td></tr><tr><td>44</td><td>60.248</td></tr><tr><td>252</td><td>60.852</td></tr><tr><td>62</td><td>66.672</td></tr><tr><td>171</td><td>68.127</td></tr><tr><td>34</td><td>68.262</td></tr><tr><td>294</td><td>68.583</td></tr><tr><td>316</td><td>68.953</td></tr><tr><td>200</td><td>69.039</td></tr><tr><td>155</td><td>69.273</td></tr><tr><td>331</td><td>70.358</td></tr><tr><td>182</td><td>70.654</td></tr><tr><td>140</td><td>70.913</td></tr><tr><td>189</td><td>73.280</td></tr><tr><td>172</td><td>74.205</td></tr><tr><td>181</td><td>75.463</td></tr><tr><td>103</td><td>75.783</td></tr><tr><td>98</td><td>76.338</td></tr><tr><td>99</td><td>76.449</td></tr><tr><td>288</td><td>76.905</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 8</strong>
+            <span>28 asteroidë</span>
+            <span>8.710–76.955 ditë</span>
+            <meter min="0" max="34"
+                   value="28" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>159</td><td>8.710</td></tr><tr><td>3</td><td>25.503</td></tr><tr><td>262</td><td>31.692</td></tr><tr><td>169</td><td>32.136</td></tr><tr><td>310</td><td>34.491</td></tr><tr><td>56</td><td>38.955</td></tr><tr><td>43</td><td>45.070</td></tr><tr><td>203</td><td>45.847</td></tr><tr><td>28</td><td>47.931</td></tr><tr><td>247</td><td>48.165</td></tr><tr><td>295</td><td>54.083</td></tr><tr><td>186</td><td>54.280</td></tr><tr><td>80</td><td>55.748</td></tr><tr><td>278</td><td>58.793</td></tr><tr><td>68</td><td>60.026</td></tr><tr><td>330</td><td>60.642</td></tr><tr><td>19</td><td>66.536</td></tr><tr><td>222</td><td>67.165</td></tr><tr><td>234</td><td>67.880</td></tr><tr><td>139</td><td>70.814</td></tr><tr><td>92</td><td>71.036</td></tr><tr><td>324</td><td>71.653</td></tr><tr><td>136</td><td>72.849</td></tr><tr><td>133</td><td>72.910</td></tr><tr><td>296</td><td>73.120</td></tr><tr><td>211</td><td>75.981</td></tr><tr><td>97</td><td>76.634</td></tr><tr><td>308</td><td>76.955</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 9</strong>
+            <span>25 asteroidë</span>
+            <span>18.709–76.128 ditë</span>
+            <meter min="0" max="34"
+                   value="25" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>269</td><td>18.709</td></tr><tr><td>51</td><td>30.891</td></tr><tr><td>25</td><td>31.507</td></tr><tr><td>194</td><td>38.215</td></tr><tr><td>323</td><td>45.144</td></tr><tr><td>230</td><td>45.292</td></tr><tr><td>163</td><td>47.141</td></tr><tr><td>61</td><td>49.731</td></tr><tr><td>227</td><td>54.095</td></tr><tr><td>38</td><td>56.500</td></tr><tr><td>313</td><td>56.697</td></tr><tr><td>336</td><td>56.820</td></tr><tr><td>8</td><td>59.397</td></tr><tr><td>77</td><td>64.637</td></tr><tr><td>250</td><td>66.252</td></tr><tr><td>299</td><td>66.857</td></tr><tr><td>127</td><td>67.929</td></tr><tr><td>137</td><td>68.768</td></tr><tr><td>285</td><td>69.877</td></tr><tr><td>289</td><td>72.023</td></tr><tr><td>213</td><td>72.738</td></tr><tr><td>143</td><td>74.365</td></tr><tr><td>86</td><td>75.006</td></tr><tr><td>96</td><td>75.648</td></tr><tr><td>175</td><td>76.128</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 10</strong>
+            <span>27 asteroidë</span>
+            <span>6.725–75.228 ditë</span>
+            <meter min="0" max="34"
+                   value="27" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>138</td><td>6.725</td></tr><tr><td>40</td><td>19.548</td></tr><tr><td>177</td><td>21.853</td></tr><tr><td>337</td><td>22.433</td></tr><tr><td>223</td><td>34.343</td></tr><tr><td>321</td><td>34.910</td></tr><tr><td>52</td><td>43.800</td></tr><tr><td>23</td><td>44.281</td></tr><tr><td>18</td><td>45.243</td></tr><tr><td>10</td><td>45.267</td></tr><tr><td>207</td><td>45.576</td></tr><tr><td>144</td><td>46.698</td></tr><tr><td>84</td><td>47.709</td></tr><tr><td>307</td><td>53.664</td></tr><tr><td>191</td><td>54.453</td></tr><tr><td>265</td><td>56.685</td></tr><tr><td>85</td><td>61.690</td></tr><tr><td>243</td><td>65.759</td></tr><tr><td>126</td><td>66.869</td></tr><tr><td>176</td><td>67.424</td></tr><tr><td>283</td><td>67.979</td></tr><tr><td>130</td><td>70.062</td></tr><tr><td>251</td><td>70.432</td></tr><tr><td>65</td><td>71.579</td></tr><tr><td>168</td><td>72.467</td></tr><tr><td>94</td><td>74.686</td></tr><tr><td>298</td><td>75.228</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 11</strong>
+            <span>26 asteroidë</span>
+            <span>5.825–75.426 ditë</span>
+            <meter min="0" max="34"
+                   value="26" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>196</td><td>5.825</td></tr><tr><td>60</td><td>22.248</td></tr><tr><td>89</td><td>36.797</td></tr><tr><td>212</td><td>40.779</td></tr><tr><td>329</td><td>40.977</td></tr><tr><td>287</td><td>41.766</td></tr><tr><td>180</td><td>45.206</td></tr><tr><td>6</td><td>47.511</td></tr><tr><td>193</td><td>52.147</td></tr><tr><td>226</td><td>53.491</td></tr><tr><td>303</td><td>57.264</td></tr><tr><td>70</td><td>57.548</td></tr><tr><td>260</td><td>60.815</td></tr><tr><td>267</td><td>61.136</td></tr><tr><td>119</td><td>67.929</td></tr><tr><td>16</td><td>69.076</td></tr><tr><td>45</td><td>71.554</td></tr><tr><td>315</td><td>71.653</td></tr><tr><td>165</td><td>71.776</td></tr><tr><td>129</td><td>72.430</td></tr><tr><td>292</td><td>72.713</td></tr><tr><td>261</td><td>74.501</td></tr><tr><td>33</td><td>74.748</td></tr><tr><td>132</td><td>74.797</td></tr><tr><td>244</td><td>75.154</td></tr><tr><td>268</td><td>75.426</td></tr></tbody>
+          </table>
+        </details>
+        <details>
+          <summary>
+            <strong>Stacioni 12</strong>
+            <span>32 asteroidë</span>
+            <span>17.785–75.944 ditë</span>
+            <meter min="0" max="34"
+                   value="32" aria-label="Numri i asteroidëve"></meter>
+          </summary>
+          <table>
+            <thead><tr><th>Asteroidi</th><th>Dita e mbërritjes</th></tr></thead>
+            <tbody><tr><td>36</td><td>17.785</td></tr><tr><td>225</td><td>20.522</td></tr><tr><td>216</td><td>31.360</td></tr><tr><td>304</td><td>33.801</td></tr><tr><td>320</td><td>35.293</td></tr><tr><td>291</td><td>41.470</td></tr><tr><td>166</td><td>44.454</td></tr><tr><td>64</td><td>49.681</td></tr><tr><td>335</td><td>51.334</td></tr><tr><td>246</td><td>51.543</td></tr><tr><td>15</td><td>52.012</td></tr><tr><td>30</td><td>52.295</td></tr><tr><td>245</td><td>53.097</td></tr><tr><td>46</td><td>55.452</td></tr><tr><td>148</td><td>57.239</td></tr><tr><td>149</td><td>60.322</td></tr><tr><td>150</td><td>60.790</td></tr><tr><td>270</td><td>61.752</td></tr><tr><td>187</td><td>62.554</td></tr><tr><td>218</td><td>64.415</td></tr><tr><td>204</td><td>65.192</td></tr><tr><td>210</td><td>65.241</td></tr><tr><td>76</td><td>66.598</td></tr><tr><td>24</td><td>66.647</td></tr><tr><td>156</td><td>70.617</td></tr><tr><td>271</td><td>70.814</td></tr><tr><td>2</td><td>71.567</td></tr><tr><td>95</td><td>72.541</td></tr><tr><td>93</td><td>72.652</td></tr><tr><td>167</td><td>73.342</td></tr><tr><td>131</td><td>73.848</td></tr><tr><td>128</td><td>75.944</td></tr></tbody>
+          </table>
+        </details></section>
+</main>
+<script>
+const schedule = document.getElementById("schedule");
+function showSchedule() {
+  document.getElementById("official").hidden = schedule.value !== "official";
+  document.getElementById("experiment").hidden = schedule.value !== "experiment";
+}
+schedule.addEventListener("change", showSchedule);
+showSchedule();
+</script>
+</body>
+</html>
+
