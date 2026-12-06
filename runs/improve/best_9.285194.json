@@ -1,0 +1,3535 @@
+{
+  "station_windows": [
+    {
+      "station_id": 1,
+      "start": 63.182,
+      "end": 66.413
+    },
+    {
+      "station_id": 2,
+      "start": 48.646,
+      "end": 51.839
+    },
+    {
+      "station_id": 3,
+      "start": 35.749,
+      "end": 38.326
+    },
+    {
+      "station_id": 4,
+      "start": 39.386,
+      "end": 42.875
+    },
+    {
+      "station_id": 5,
+      "start": 70.975,
+      "end": 73.724
+    },
+    {
+      "station_id": 6,
+      "start": 52.912,
+      "end": 56.598
+    },
+    {
+      "station_id": 7,
+      "start": 67.633,
+      "end": 69.717
+    },
+    {
+      "station_id": 8,
+      "start": 74.785,
+      "end": 77.312
+    },
+    {
+      "station_id": 9,
+      "start": 44.047,
+      "end": 47.265
+    },
+    {
+      "station_id": 10,
+      "start": 57.77,
+      "end": 62.134
+    },
+    {
+      "station_id": 11,
+      "start": 5.825,
+      "end": 25.133
+    },
+    {
+      "station_id": 12,
+      "start": 26.97,
+      "end": 34.442
+    }
+  ],
+  "deliveries": [
+    {
+      "asteroid_id": 1,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 68.311,
+      "materials": [
+        0.463948,
+        0.462463,
+        0.460973
+      ]
+    },
+    {
+      "asteroid_id": 2,
+      "station_id": 8,
+      "opportunity_index": 1,
+      "arrival": 75.968,
+      "materials": [
+        0.177697,
+        0.17488,
+        0.172019
+      ]
+    },
+    {
+      "asteroid_id": 3,
+      "station_id": 1,
+      "opportunity_index": 3,
+      "arrival": 63.528,
+      "materials": [
+        0.268718,
+        0.267555,
+        0.266387
+      ]
+    },
+    {
+      "asteroid_id": 4,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 63.984,
+      "materials": [
+        0.481833,
+        0.473054,
+        0.464119
+      ]
+    },
+    {
+      "asteroid_id": 5,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 53.615,
+      "materials": [
+        0.370461,
+        0.242607,
+        0.086569
+      ]
+    },
+    {
+      "asteroid_id": 6,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 42.148,
+      "materials": [
+        0.319088,
+        0.109857,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 7,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 40.829,
+      "materials": [
+        0.239224,
+        0.205333,
+        0.167615
+      ]
+    },
+    {
+      "asteroid_id": 8,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 58.978,
+      "materials": [
+        0.461866,
+        0.494055,
+        0.523599
+      ]
+    },
+    {
+      "asteroid_id": 9,
+      "station_id": 8,
+      "opportunity_index": 5,
+      "arrival": 75.734,
+      "materials": [
+        0.316817,
+        0.264704,
+        0.205955
+      ]
+    },
+    {
+      "asteroid_id": 10,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 46.229,
+      "materials": [
+        0.31046,
+        0.264876,
+        0.213992
+      ]
+    },
+    {
+      "asteroid_id": 11,
+      "station_id": 10,
+      "opportunity_index": 4,
+      "arrival": 58.041,
+      "materials": [
+        0.350622,
+        0.324045,
+        0.295704
+      ]
+    },
+    {
+      "asteroid_id": 12,
+      "station_id": 6,
+      "opportunity_index": 2,
+      "arrival": 55.106,
+      "materials": [
+        0.274813,
+        0.207496,
+        0.128548
+      ]
+    },
+    {
+      "asteroid_id": 13,
+      "station_id": 9,
+      "opportunity_index": 3,
+      "arrival": 47.215,
+      "materials": [
+        0.492156,
+        0.515315,
+        0.537263
+      ]
+    },
+    {
+      "asteroid_id": 14,
+      "station_id": 6,
+      "opportunity_index": 2,
+      "arrival": 56.179,
+      "materials": [
+        0.478917,
+        0.515601,
+        0.548905
+      ]
+    },
+    {
+      "asteroid_id": 15,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 49.977,
+      "materials": [
+        0.319893,
+        0.298811,
+        0.276494
+      ]
+    },
+    {
+      "asteroid_id": 16,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 66.363,
+      "materials": [
+        0.416147,
+        0.427931,
+        0.439361
+      ]
+    },
+    {
+      "asteroid_id": 17,
+      "station_id": 2,
+      "opportunity_index": 1,
+      "arrival": 50.754,
+      "materials": [
+        0.519739,
+        0.54089,
+        0.5611
+      ]
+    },
+    {
+      "asteroid_id": 18,
+      "station_id": 11,
+      "opportunity_index": 1,
+      "arrival": 24.628,
+      "materials": [
+        0.409868,
+        0.312934,
+        0.199682
+      ]
+    },
+    {
+      "asteroid_id": 19,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 48.794,
+      "materials": [
+        0.325116,
+        0.335586,
+        0.345695
+      ]
+    },
+    {
+      "asteroid_id": 20,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 31.138,
+      "materials": [
+        0.386023,
+        0.249839,
+        0.083182
+      ]
+    },
+    {
+      "asteroid_id": 21,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 42.234,
+      "materials": [
+        0.453265,
+        0.416284,
+        0.376685
+      ]
+    },
+    {
+      "asteroid_id": 22,
+      "station_id": 12,
+      "opportunity_index": 2,
+      "arrival": 28.696,
+      "materials": [
+        0.37506,
+        0.368226,
+        0.361271
+      ]
+    },
+    {
+      "asteroid_id": 23,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 45.255,
+      "materials": [
+        0.490951,
+        0.49582,
+        0.50064
+      ]
+    },
+    {
+      "asteroid_id": 24,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 65.722,
+      "materials": [
+        0.249283,
+        0.204624,
+        0.153882
+      ]
+    },
+    {
+      "asteroid_id": 25,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 27.895,
+      "materials": [
+        0.448636,
+        0.450182,
+        0.451723
+      ]
+    },
+    {
+      "asteroid_id": 26,
+      "station_id": 3,
+      "opportunity_index": 4,
+      "arrival": 36.217,
+      "materials": [
+        0.486537,
+        0.524531,
+        0.558941
+      ]
+    },
+    {
+      "asteroid_id": 27,
+      "station_id": 10,
+      "opportunity_index": 3,
+      "arrival": 58.571,
+      "materials": [
+        0.476887,
+        0.514128,
+        0.547854
+      ]
+    },
+    {
+      "asteroid_id": 28,
+      "station_id": 9,
+      "opportunity_index": 3,
+      "arrival": 46.747,
+      "materials": [
+        0.505339,
+        0.55896,
+        0.605025
+      ]
+    },
+    {
+      "asteroid_id": 29,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 50.532,
+      "materials": [
+        0.395407,
+        0.432394,
+        0.464989
+      ]
+    },
+    {
+      "asteroid_id": 30,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 50.421,
+      "materials": [
+        0.426846,
+        0.377668,
+        0.323809
+      ]
+    },
+    {
+      "asteroid_id": 31,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 35.897,
+      "materials": [
+        0.518197,
+        0.570662,
+        0.6162
+      ]
+    },
+    {
+      "asteroid_id": 32,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 26.97,
+      "materials": [
+        0.526592,
+        0.572634,
+        0.613667
+      ]
+    },
+    {
+      "asteroid_id": 33,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 56.389,
+      "materials": [
+        0.462978,
+        0.465078,
+        0.467169
+      ]
+    },
+    {
+      "asteroid_id": 34,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 68.262,
+      "materials": [
+        0.209703,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 35,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 37.463,
+      "materials": [
+        0.424521,
+        0.409502,
+        0.393986
+      ]
+    },
+    {
+      "asteroid_id": 36,
+      "station_id": 2,
+      "opportunity_index": 3,
+      "arrival": 50.877,
+      "materials": [
+        0.38296,
+        0.416973,
+        0.447211
+      ]
+    },
+    {
+      "asteroid_id": 37,
+      "station_id": 10,
+      "opportunity_index": 5,
+      "arrival": 60.766,
+      "materials": [
+        0.472617,
+        0.444728,
+        0.415359
+      ]
+    },
+    {
+      "asteroid_id": 38,
+      "station_id": 5,
+      "opportunity_index": 3,
+      "arrival": 71.135,
+      "materials": [
+        0.428611,
+        0.446841,
+        0.46422
+      ]
+    },
+    {
+      "asteroid_id": 39,
+      "station_id": 10,
+      "opportunity_index": 5,
+      "arrival": 61.506,
+      "materials": [
+        0.438503,
+        0.42299,
+        0.406963
+      ]
+    },
+    {
+      "asteroid_id": 40,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 37.167,
+      "materials": [
+        0.442335,
+        0.433219,
+        0.423923
+      ]
+    },
+    {
+      "asteroid_id": 41,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 31.236,
+      "materials": [
+        0.385892,
+        0.358292,
+        0.328953
+      ]
+    },
+    {
+      "asteroid_id": 42,
+      "station_id": 6,
+      "opportunity_index": 2,
+      "arrival": 53.713,
+      "materials": [
+        0.458366,
+        0.450014,
+        0.441515
+      ]
+    },
+    {
+      "asteroid_id": 43,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 8.056,
+      "materials": [
+        0.463803,
+        0.49649,
+        0.526454
+      ]
+    },
+    {
+      "asteroid_id": 44,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 46.118,
+      "materials": [
+        0.314781,
+        0.302846,
+        0.29049
+      ]
+    },
+    {
+      "asteroid_id": 45,
+      "station_id": 4,
+      "opportunity_index": 2,
+      "arrival": 41.47,
+      "materials": [
+        0.477367,
+        0.50318,
+        0.527415
+      ]
+    },
+    {
+      "asteroid_id": 46,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 57.77,
+      "materials": [
+        0.514595,
+        0.552846,
+        0.587699
+      ]
+    },
+    {
+      "asteroid_id": 47,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 63.528,
+      "materials": [
+        0.386668,
+        0.272984,
+        0.136885
+      ]
+    },
+    {
+      "asteroid_id": 48,
+      "station_id": 8,
+      "opportunity_index": 3,
+      "arrival": 74.822,
+      "materials": [
+        0.312479,
+        0.279439,
+        0.243474
+      ]
+    },
+    {
+      "asteroid_id": 49,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 63.232,
+      "materials": [
+        0.301369,
+        0.318181,
+        0.333928
+      ]
+    },
+    {
+      "asteroid_id": 50,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 16.243,
+      "materials": [
+        0.510303,
+        0.545467,
+        0.577779
+      ]
+    },
+    {
+      "asteroid_id": 51,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 27.735,
+      "materials": [
+        0.439002,
+        0.469252,
+        0.49705
+      ]
+    },
+    {
+      "asteroid_id": 52,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 44.836,
+      "materials": [
+        0.489397,
+        0.488924,
+        0.488451
+      ]
+    },
+    {
+      "asteroid_id": 53,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 68.805,
+      "materials": [
+        0.422053,
+        0.46856,
+        0.508152
+      ]
+    },
+    {
+      "asteroid_id": 54,
+      "station_id": 2,
+      "opportunity_index": 3,
+      "arrival": 49.743,
+      "materials": [
+        0.480106,
+        0.528714,
+        0.570904
+      ]
+    },
+    {
+      "asteroid_id": 55,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 58.177,
+      "materials": [
+        0.397504,
+        0.332834,
+        0.260001
+      ]
+    },
+    {
+      "asteroid_id": 56,
+      "station_id": 10,
+      "opportunity_index": 2,
+      "arrival": 59.964,
+      "materials": [
+        0.463174,
+        0.450821,
+        0.438155
+      ]
+    },
+    {
+      "asteroid_id": 57,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 39.546,
+      "materials": [
+        0.45246,
+        0.460732,
+        0.468846
+      ]
+    },
+    {
+      "asteroid_id": 58,
+      "station_id": 4,
+      "opportunity_index": 2,
+      "arrival": 41.236,
+      "materials": [
+        0.512216,
+        0.55806,
+        0.598765
+      ]
+    },
+    {
+      "asteroid_id": 59,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 44.787,
+      "materials": [
+        0.514989,
+        0.556344,
+        0.593659
+      ]
+    },
+    {
+      "asteroid_id": 60,
+      "station_id": 6,
+      "opportunity_index": 2,
+      "arrival": 54.28,
+      "materials": [
+        0.370466,
+        0.405851,
+        0.436916
+      ]
+    },
+    {
+      "asteroid_id": 61,
+      "station_id": 8,
+      "opportunity_index": 4,
+      "arrival": 75.376,
+      "materials": [
+        0.487095,
+        0.491926,
+        0.496709
+      ]
+    },
+    {
+      "asteroid_id": 62,
+      "station_id": 6,
+      "opportunity_index": 3,
+      "arrival": 55.082,
+      "materials": [
+        0.439479,
+        0.440993,
+        0.442502
+      ]
+    },
+    {
+      "asteroid_id": 63,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 32.186,
+      "materials": [
+        0.352768,
+        0.376517,
+        0.398393
+      ]
+    },
+    {
+      "asteroid_id": 64,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 68.127,
+      "materials": [
+        0.309471,
+        0.338214,
+        0.363576
+      ]
+    },
+    {
+      "asteroid_id": 65,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 40.545,
+      "materials": [
+        0.528692,
+        0.57919,
+        0.623523
+      ]
+    },
+    {
+      "asteroid_id": 66,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 37.463,
+      "materials": [
+        0.441833,
+        0.406428,
+        0.368556
+      ]
+    },
+    {
+      "asteroid_id": 67,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 58.707,
+      "materials": [
+        0.258146,
+        0.10139,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 68,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 33.271,
+      "materials": [
+        0.26433,
+        0.184754,
+        0.089225
+      ]
+    },
+    {
+      "asteroid_id": 69,
+      "station_id": 2,
+      "opportunity_index": 3,
+      "arrival": 51.124,
+      "materials": [
+        0.383252,
+        0.35086,
+        0.316103
+      ]
+    },
+    {
+      "asteroid_id": 70,
+      "station_id": 10,
+      "opportunity_index": 3,
+      "arrival": 58.756,
+      "materials": [
+        0.487125,
+        0.522213,
+        0.5543
+      ]
+    },
+    {
+      "asteroid_id": 71,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 64.872,
+      "materials": [
+        0.434076,
+        0.406674,
+        0.377726
+      ]
+    },
+    {
+      "asteroid_id": 72,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 58.842,
+      "materials": [
+        0.193354,
+        0.19006,
+        0.186712
+      ]
+    },
+    {
+      "asteroid_id": 73,
+      "station_id": 1,
+      "opportunity_index": 4,
+      "arrival": 63.996,
+      "materials": [
+        0.38751,
+        0.312962,
+        0.227681
+      ]
+    },
+    {
+      "asteroid_id": 74,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 41.384,
+      "materials": [
+        0.270074,
+        0.287823,
+        0.304213
+      ]
+    },
+    {
+      "asteroid_id": 75,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 39.707,
+      "materials": [
+        0.49141,
+        0.529785,
+        0.564539
+      ]
+    },
+    {
+      "asteroid_id": 76,
+      "station_id": 1,
+      "opportunity_index": 4,
+      "arrival": 65.55,
+      "materials": [
+        0.488311,
+        0.513871,
+        0.537925
+      ]
+    },
+    {
+      "asteroid_id": 77,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 67.744,
+      "materials": [
+        0.325992,
+        0.358998,
+        0.387645
+      ]
+    },
+    {
+      "asteroid_id": 78,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 35.872,
+      "materials": [
+        0.480237,
+        0.494306,
+        0.507936
+      ]
+    },
+    {
+      "asteroid_id": 79,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 24.467,
+      "materials": [
+        0.275397,
+        0.269721,
+        0.263933
+      ]
+    },
+    {
+      "asteroid_id": 80,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 37.438,
+      "materials": [
+        0.345561,
+        0.359623,
+        0.37306
+      ]
+    },
+    {
+      "asteroid_id": 81,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 42.653,
+      "materials": [
+        0.248677,
+        0.261477,
+        0.273538
+      ]
+    },
+    {
+      "asteroid_id": 82,
+      "station_id": 11,
+      "opportunity_index": 1,
+      "arrival": 24.874,
+      "materials": [
+        0.426151,
+        0.43083,
+        0.435456
+      ]
+    },
+    {
+      "asteroid_id": 83,
+      "station_id": 11,
+      "opportunity_index": 2,
+      "arrival": 24.517,
+      "materials": [
+        0.453026,
+        0.461307,
+        0.469432
+      ]
+    },
+    {
+      "asteroid_id": 84,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 42.259,
+      "materials": [
+        0.395407,
+        0.354827,
+        0.310745
+      ]
+    },
+    {
+      "asteroid_id": 85,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 42.789,
+      "materials": [
+        0.431883,
+        0.477193,
+        0.516219
+      ]
+    },
+    {
+      "asteroid_id": 86,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 75.944,
+      "materials": [
+        0.354352,
+        0.284132,
+        0.20357
+      ]
+    },
+    {
+      "asteroid_id": 87,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 37.894,
+      "materials": [
+        0.223376,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 88,
+      "station_id": 7,
+      "opportunity_index": 4,
+      "arrival": 69.372,
+      "materials": [
+        0.311296,
+        0.243443,
+        0.164844
+      ]
+    },
+    {
+      "asteroid_id": 89,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 54.391,
+      "materials": [
+        0.445256,
+        0.456101,
+        0.466669
+      ]
+    },
+    {
+      "asteroid_id": 90,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 59.545,
+      "materials": [
+        0.503083,
+        0.509668,
+        0.516165
+      ]
+    },
+    {
+      "asteroid_id": 91,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 51.839,
+      "materials": [
+        0.407717,
+        0.418862,
+        0.429684
+      ]
+    },
+    {
+      "asteroid_id": 93,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 76.4,
+      "materials": [
+        0.252786,
+        0.164901,
+        0.057545
+      ]
+    },
+    {
+      "asteroid_id": 94,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 76.56,
+      "materials": [
+        0.344715,
+        0.2836,
+        0.214229
+      ]
+    },
+    {
+      "asteroid_id": 95,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 77.152,
+      "materials": [
+        0.524728,
+        0.563732,
+        0.599271
+      ]
+    },
+    {
+      "asteroid_id": 96,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 76.572,
+      "materials": [
+        0.31399,
+        0.244913,
+        0.164821
+      ]
+    },
+    {
+      "asteroid_id": 97,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 76.634,
+      "materials": [
+        0.475266,
+        0.546198,
+        0.599586
+      ]
+    },
+    {
+      "asteroid_id": 98,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 75.561,
+      "materials": [
+        0.21307,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 99,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 75.389,
+      "materials": [
+        0.287012,
+        0.309638,
+        0.330104
+      ]
+    },
+    {
+      "asteroid_id": 100,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 75.031,
+      "materials": [
+        0.200804,
+        0.138441,
+        0.0633
+      ]
+    },
+    {
+      "asteroid_id": 101,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 74.785,
+      "materials": [
+        0.303839,
+        0.282107,
+        0.259006
+      ]
+    },
+    {
+      "asteroid_id": 102,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 74.97,
+      "materials": [
+        0.37668,
+        0.394405,
+        0.411204
+      ]
+    },
+    {
+      "asteroid_id": 111,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 73.712,
+      "materials": [
+        0.355257,
+        0.284858,
+        0.20409
+      ]
+    },
+    {
+      "asteroid_id": 113,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 73.453,
+      "materials": [
+        0.480836,
+        0.513206,
+        0.543025
+      ]
+    },
+    {
+      "asteroid_id": 114,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 73.527,
+      "materials": [
+        0.383344,
+        0.360199,
+        0.3358
+      ]
+    },
+    {
+      "asteroid_id": 115,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.898,
+      "materials": [
+        0.238087,
+        0.067832,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 116,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.775,
+      "materials": [
+        0.376716,
+        0.406135,
+        0.432777
+      ]
+    },
+    {
+      "asteroid_id": 117,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.356,
+      "materials": [
+        0.427023,
+        0.387757,
+        0.345406
+      ]
+    },
+    {
+      "asteroid_id": 118,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.738,
+      "materials": [
+        0.488598,
+        0.539564,
+        0.583518
+      ]
+    },
+    {
+      "asteroid_id": 119,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.799,
+      "materials": [
+        0.22148,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 120,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 73.367,
+      "materials": [
+        0.2687,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 122,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.479,
+      "materials": [
+        0.510443,
+        0.552912,
+        0.591043
+      ]
+    },
+    {
+      "asteroid_id": 126,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 64.045,
+      "materials": [
+        0.412533,
+        0.389867,
+        0.366073
+      ]
+    },
+    {
+      "asteroid_id": 127,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.442,
+      "materials": [
+        0.550704,
+        0.615331,
+        0.669418
+      ]
+    },
+    {
+      "asteroid_id": 128,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 69.668,
+      "materials": [
+        0.443599,
+        0.413123,
+        0.380794
+      ]
+    },
+    {
+      "asteroid_id": 129,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 54.49,
+      "materials": [
+        0.503467,
+        0.528499,
+        0.552139
+      ]
+    },
+    {
+      "asteroid_id": 130,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 57.893,
+      "materials": [
+        0.344972,
+        0.372675,
+        0.397671
+      ]
+    },
+    {
+      "asteroid_id": 133,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 35.848,
+      "materials": [
+        0.3132,
+        0.290799,
+        0.266986
+      ]
+    },
+    {
+      "asteroid_id": 134,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 64.181,
+      "materials": [
+        0.260241,
+        0.226872,
+        0.190031
+      ]
+    },
+    {
+      "asteroid_id": 135,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 71.801,
+      "materials": [
+        0.363305,
+        0.35406,
+        0.344591
+      ]
+    },
+    {
+      "asteroid_id": 137,
+      "station_id": 1,
+      "opportunity_index": 5,
+      "arrival": 65.019,
+      "materials": [
+        0.438704,
+        0.38816,
+        0.332805
+      ]
+    },
+    {
+      "asteroid_id": 138,
+      "station_id": 4,
+      "opportunity_index": 3,
+      "arrival": 42.875,
+      "materials": [
+        0.412954,
+        0.376217,
+        0.336676
+      ]
+    },
+    {
+      "asteroid_id": 139,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 65.291,
+      "materials": [
+        0.35507,
+        0.391676,
+        0.423326
+      ]
+    },
+    {
+      "asteroid_id": 140,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 65.106,
+      "materials": [
+        0.384374,
+        0.30969,
+        0.224173
+      ]
+    },
+    {
+      "asteroid_id": 141,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 25.133,
+      "materials": [
+        0.395156,
+        0.29238,
+        0.171049
+      ]
+    },
+    {
+      "asteroid_id": 142,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 39.423,
+      "materials": [
+        0.33327,
+        0.124787,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 143,
+      "station_id": 8,
+      "opportunity_index": 1,
+      "arrival": 75.265,
+      "materials": [
+        0.362466,
+        0.267395,
+        0.155056
+      ]
+    },
+    {
+      "asteroid_id": 144,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 40.163,
+      "materials": [
+        0.225035,
+        0.180877,
+        0.130264
+      ]
+    },
+    {
+      "asteroid_id": 145,
+      "station_id": 7,
+      "opportunity_index": 2,
+      "arrival": 67.942,
+      "materials": [
+        0.344281,
+        0.217447,
+        0.061388
+      ]
+    },
+    {
+      "asteroid_id": 146,
+      "station_id": 5,
+      "opportunity_index": 5,
+      "arrival": 73.515,
+      "materials": [
+        0.386756,
+        0.337165,
+        0.282414
+      ]
+    },
+    {
+      "asteroid_id": 147,
+      "station_id": 6,
+      "opportunity_index": 2,
+      "arrival": 53.615,
+      "materials": [
+        0.333026,
+        0.247864,
+        0.147516
+      ]
+    },
+    {
+      "asteroid_id": 148,
+      "station_id": 10,
+      "opportunity_index": 2,
+      "arrival": 59.052,
+      "materials": [
+        0.369631,
+        0.243001,
+        0.088595
+      ]
+    },
+    {
+      "asteroid_id": 149,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 61.949,
+      "materials": [
+        0.237758,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 150,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 55.254,
+      "materials": [
+        0.339679,
+        0.313443,
+        0.285437
+      ]
+    },
+    {
+      "asteroid_id": 151,
+      "station_id": 9,
+      "opportunity_index": 1,
+      "arrival": 45.082,
+      "materials": [
+        0.251799,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 152,
+      "station_id": 10,
+      "opportunity_index": 2,
+      "arrival": 59.841,
+      "materials": [
+        0.315325,
+        0.202455,
+        0.064077
+      ]
+    },
+    {
+      "asteroid_id": 153,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 33.554,
+      "materials": [
+        0.359405,
+        0.301577,
+        0.236513
+      ]
+    },
+    {
+      "asteroid_id": 154,
+      "station_id": 1,
+      "opportunity_index": 2,
+      "arrival": 64.687,
+      "materials": [
+        0.331018,
+        0.220112,
+        0.085249
+      ]
+    },
+    {
+      "asteroid_id": 155,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 25.01,
+      "materials": [
+        0.395765,
+        0.291088,
+        0.16728
+      ]
+    },
+    {
+      "asteroid_id": 156,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 55.279,
+      "materials": [
+        0.328568,
+        0.20315,
+        0.048137
+      ]
+    },
+    {
+      "asteroid_id": 157,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 64.625,
+      "materials": [
+        0.405593,
+        0.335928,
+        0.257084
+      ]
+    },
+    {
+      "asteroid_id": 158,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 42.037,
+      "materials": [
+        0.269124,
+        0.247167,
+        0.223655
+      ]
+    },
+    {
+      "asteroid_id": 159,
+      "station_id": 1,
+      "opportunity_index": 5,
+      "arrival": 65.587,
+      "materials": [
+        0.378681,
+        0.345556,
+        0.309939
+      ]
+    },
+    {
+      "asteroid_id": 160,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 69.323,
+      "materials": [
+        0.374935,
+        0.334706,
+        0.29087
+      ]
+    },
+    {
+      "asteroid_id": 161,
+      "station_id": 7,
+      "opportunity_index": 4,
+      "arrival": 69.286,
+      "materials": [
+        0.388139,
+        0.310469,
+        0.221274
+      ]
+    },
+    {
+      "asteroid_id": 162,
+      "station_id": 2,
+      "opportunity_index": 1,
+      "arrival": 51.568,
+      "materials": [
+        0.356213,
+        0.295682,
+        0.227241
+      ]
+    },
+    {
+      "asteroid_id": 163,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 47.141,
+      "materials": [
+        0.412027,
+        0.338978,
+        0.256061
+      ]
+    },
+    {
+      "asteroid_id": 164,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 40.681,
+      "materials": [
+        0.38731,
+        0.418694,
+        0.446978
+      ]
+    },
+    {
+      "asteroid_id": 165,
+      "station_id": 10,
+      "opportunity_index": 2,
+      "arrival": 61.086,
+      "materials": [
+        0.300159,
+        0.269818,
+        0.236892
+      ]
+    },
+    {
+      "asteroid_id": 166,
+      "station_id": 5,
+      "opportunity_index": 4,
+      "arrival": 70.975,
+      "materials": [
+        0.275345,
+        0.188507,
+        0.083681
+      ]
+    },
+    {
+      "asteroid_id": 167,
+      "station_id": 6,
+      "opportunity_index": 1,
+      "arrival": 56.08,
+      "materials": [
+        0.488766,
+        0.507292,
+        0.525056
+      ]
+    },
+    {
+      "asteroid_id": 168,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 36.304,
+      "materials": [
+        0.333102,
+        0.307853,
+        0.280928
+      ]
+    },
+    {
+      "asteroid_id": 169,
+      "station_id": 3,
+      "opportunity_index": 2,
+      "arrival": 37.204,
+      "materials": [
+        0.402452,
+        0.367844,
+        0.330671
+      ]
+    },
+    {
+      "asteroid_id": 170,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.639,
+      "materials": [
+        0.497276,
+        0.501678,
+        0.506039
+      ]
+    },
+    {
+      "asteroid_id": 171,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 68.127,
+      "materials": [
+        0.347813,
+        0.179837,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 173,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 48.646,
+      "materials": [
+        0.421826,
+        0.390456,
+        0.357038
+      ]
+    },
+    {
+      "asteroid_id": 174,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 32.469,
+      "materials": [
+        0.419179,
+        0.446729,
+        0.472167
+      ]
+    },
+    {
+      "asteroid_id": 175,
+      "station_id": 8,
+      "opportunity_index": 6,
+      "arrival": 77.312,
+      "materials": [
+        0.42879,
+        0.468328,
+        0.503259
+      ]
+    },
+    {
+      "asteroid_id": 176,
+      "station_id": 5,
+      "opportunity_index": 1,
+      "arrival": 71.616,
+      "materials": [
+        0.36412,
+        0.261266,
+        0.138703
+      ]
+    },
+    {
+      "asteroid_id": 177,
+      "station_id": 2,
+      "opportunity_index": 4,
+      "arrival": 51.703,
+      "materials": [
+        0.474039,
+        0.516466,
+        0.554138
+      ]
+    },
+    {
+      "asteroid_id": 178,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 27.907,
+      "materials": [
+        0.273021,
+        0.260912,
+        0.248308
+      ]
+    },
+    {
+      "asteroid_id": 179,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 49.78,
+      "materials": [
+        0.328424,
+        0.160456,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 180,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 40.508,
+      "materials": [
+        0.449482,
+        0.407474,
+        0.362119
+      ]
+    },
+    {
+      "asteroid_id": 181,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 56.598,
+      "materials": [
+        0.227216,
+        0.02192,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 182,
+      "station_id": 5,
+      "opportunity_index": 2,
+      "arrival": 72.479,
+      "materials": [
+        0.370283,
+        0.262277,
+        0.133097
+      ]
+    },
+    {
+      "asteroid_id": 183,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 46.118,
+      "materials": [
+        0.463974,
+        0.45607,
+        0.448035
+      ]
+    },
+    {
+      "asteroid_id": 184,
+      "station_id": 5,
+      "opportunity_index": 1,
+      "arrival": 73.157,
+      "materials": [
+        0.314,
+        0.295041,
+        0.275056
+      ]
+    },
+    {
+      "asteroid_id": 185,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 10.757,
+      "materials": [
+        0.487451,
+        0.515471,
+        0.541653
+      ]
+    },
+    {
+      "asteroid_id": 186,
+      "station_id": 3,
+      "opportunity_index": 2,
+      "arrival": 37.648,
+      "materials": [
+        0.446491,
+        0.406104,
+        0.362589
+      ]
+    },
+    {
+      "asteroid_id": 187,
+      "station_id": 9,
+      "opportunity_index": 1,
+      "arrival": 44.047,
+      "materials": [
+        0.445938,
+        0.457687,
+        0.469109
+      ]
+    },
+    {
+      "asteroid_id": 188,
+      "station_id": 9,
+      "opportunity_index": 2,
+      "arrival": 46.957,
+      "materials": [
+        0.38846,
+        0.41674,
+        0.442571
+      ]
+    },
+    {
+      "asteroid_id": 189,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 53.689,
+      "materials": [
+        0.435986,
+        0.380083,
+        0.318363
+      ]
+    },
+    {
+      "asteroid_id": 190,
+      "station_id": 1,
+      "opportunity_index": 3,
+      "arrival": 65.5,
+      "materials": [
+        0.328081,
+        0.313956,
+        0.299269
+      ]
+    },
+    {
+      "asteroid_id": 191,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 68.509,
+      "materials": [
+        0.351076,
+        0.382738,
+        0.410815
+      ]
+    },
+    {
+      "asteroid_id": 192,
+      "station_id": 11,
+      "opportunity_index": 1,
+      "arrival": 22.408,
+      "materials": [
+        0.351892,
+        0.365886,
+        0.379274
+      ]
+    },
+    {
+      "asteroid_id": 193,
+      "station_id": 8,
+      "opportunity_index": 4,
+      "arrival": 75.08,
+      "materials": [
+        0.31669,
+        0.244428,
+        0.160321
+      ]
+    },
+    {
+      "asteroid_id": 194,
+      "station_id": 6,
+      "opportunity_index": 2,
+      "arrival": 52.924,
+      "materials": [
+        0.485852,
+        0.537116,
+        0.581212
+      ]
+    },
+    {
+      "asteroid_id": 195,
+      "station_id": 3,
+      "opportunity_index": 2,
+      "arrival": 38.141,
+      "materials": [
+        0.476574,
+        0.52393,
+        0.565189
+      ]
+    },
+    {
+      "asteroid_id": 196,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 5.825,
+      "materials": [
+        0.393997,
+        0.428445,
+        0.459146
+      ]
+    },
+    {
+      "asteroid_id": 197,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 10.424,
+      "materials": [
+        0.492412,
+        0.504897,
+        0.517048
+      ]
+    },
+    {
+      "asteroid_id": 198,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 68.903,
+      "materials": [
+        0.413146,
+        0.320572,
+        0.213029
+      ]
+    },
+    {
+      "asteroid_id": 199,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 66.413,
+      "materials": [
+        0.407304,
+        0.408261,
+        0.409216
+      ]
+    },
+    {
+      "asteroid_id": 200,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 69.039,
+      "materials": [
+        0.323006,
+        0.255832,
+        0.178391
+      ]
+    },
+    {
+      "asteroid_id": 201,
+      "station_id": 8,
+      "opportunity_index": 1,
+      "arrival": 75.845,
+      "materials": [
+        0.302608,
+        0.08373,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 202,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 67.942,
+      "materials": [
+        0.372143,
+        0.321317,
+        0.264922
+      ]
+    },
+    {
+      "asteroid_id": 203,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 44.811,
+      "materials": [
+        0.347707,
+        0.361856,
+        0.375377
+      ]
+    },
+    {
+      "asteroid_id": 204,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 64.169,
+      "materials": [
+        0.295449,
+        0.292826,
+        0.29018
+      ]
+    },
+    {
+      "asteroid_id": 206,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 71.049,
+      "materials": [
+        0.303492,
+        0.274669,
+        0.243518
+      ]
+    },
+    {
+      "asteroid_id": 207,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 46.661,
+      "materials": [
+        0.497817,
+        0.544053,
+        0.584849
+      ]
+    },
+    {
+      "asteroid_id": 208,
+      "station_id": 12,
+      "opportunity_index": 2,
+      "arrival": 31.421,
+      "materials": [
+        0.46813,
+        0.495039,
+        0.520184
+      ]
+    },
+    {
+      "asteroid_id": 209,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 62.134,
+      "materials": [
+        0.40523,
+        0.305966,
+        0.189552
+      ]
+    },
+    {
+      "asteroid_id": 210,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 24.96,
+      "materials": [
+        0.416442,
+        0.323979,
+        0.216669
+      ]
+    },
+    {
+      "asteroid_id": 211,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 54.095,
+      "materials": [
+        0.430159,
+        0.461804,
+        0.490674
+      ]
+    },
+    {
+      "asteroid_id": 212,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 36.168,
+      "materials": [
+        0.364656,
+        0.38116,
+        0.396838
+      ]
+    },
+    {
+      "asteroid_id": 213,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 23.555,
+      "materials": [
+        0.345035,
+        0.377991,
+        0.406923
+      ]
+    },
+    {
+      "asteroid_id": 214,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 59.262,
+      "materials": [
+        0.323384,
+        0.230554,
+        0.119729
+      ]
+    },
+    {
+      "asteroid_id": 215,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 36.168,
+      "materials": [
+        0.479124,
+        0.490795,
+        0.502166
+      ]
+    },
+    {
+      "asteroid_id": 216,
+      "station_id": 2,
+      "opportunity_index": 2,
+      "arrival": 50.138,
+      "materials": [
+        0.361221,
+        0.241994,
+        0.097276
+      ]
+    },
+    {
+      "asteroid_id": 217,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 57.967,
+      "materials": [
+        0.503466,
+        0.514719,
+        0.525708
+      ]
+    },
+    {
+      "asteroid_id": 218,
+      "station_id": 1,
+      "opportunity_index": 2,
+      "arrival": 63.355,
+      "materials": [
+        0.318469,
+        0.324942,
+        0.331277
+      ]
+    },
+    {
+      "asteroid_id": 219,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 33.764,
+      "materials": [
+        0.361735,
+        0.399902,
+        0.432734
+      ]
+    },
+    {
+      "asteroid_id": 220,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 22.914,
+      "materials": [
+        0.369457,
+        0.416679,
+        0.455101
+      ]
+    },
+    {
+      "asteroid_id": 221,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 34.442,
+      "materials": [
+        0.324138,
+        0.358145,
+        0.387435
+      ]
+    },
+    {
+      "asteroid_id": 222,
+      "station_id": 7,
+      "opportunity_index": 3,
+      "arrival": 68.25,
+      "materials": [
+        0.283612,
+        0.295934,
+        0.307667
+      ]
+    },
+    {
+      "asteroid_id": 223,
+      "station_id": 12,
+      "opportunity_index": 2,
+      "arrival": 32.371,
+      "materials": [
+        0.394691,
+        0.407402,
+        0.419675
+      ]
+    },
+    {
+      "asteroid_id": 224,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 45.243,
+      "materials": [
+        0.371582,
+        0.387726,
+        0.403098
+      ]
+    },
+    {
+      "asteroid_id": 225,
+      "station_id": 11,
+      "opportunity_index": 1,
+      "arrival": 21.594,
+      "materials": [
+        0.336498,
+        0.351118,
+        0.365038
+      ]
+    },
+    {
+      "asteroid_id": 226,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 38.326,
+      "materials": [
+        0.283738,
+        0.303513,
+        0.321663
+      ]
+    },
+    {
+      "asteroid_id": 227,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 49.447,
+      "materials": [
+        0.443471,
+        0.389517,
+        0.330187
+      ]
+    },
+    {
+      "asteroid_id": 228,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 73.305,
+      "materials": [
+        0.239174,
+        0.233379,
+        0.22745
+      ]
+    },
+    {
+      "asteroid_id": 229,
+      "station_id": 8,
+      "opportunity_index": 3,
+      "arrival": 75.635,
+      "materials": [
+        0.391474,
+        0.407405,
+        0.422627
+      ]
+    },
+    {
+      "asteroid_id": 230,
+      "station_id": 9,
+      "opportunity_index": 1,
+      "arrival": 45.292,
+      "materials": [
+        0.440234,
+        0.450958,
+        0.461406
+      ]
+    },
+    {
+      "asteroid_id": 231,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 61.851,
+      "materials": [
+        0.375487,
+        0.298141,
+        0.20906
+      ]
+    },
+    {
+      "asteroid_id": 232,
+      "station_id": 8,
+      "opportunity_index": 1,
+      "arrival": 75.66,
+      "materials": [
+        0.414488,
+        0.323303,
+        0.217575
+      ]
+    },
+    {
+      "asteroid_id": 233,
+      "station_id": 6,
+      "opportunity_index": 3,
+      "arrival": 53.972,
+      "materials": [
+        0.484348,
+        0.512597,
+        0.538963
+      ]
+    },
+    {
+      "asteroid_id": 234,
+      "station_id": 7,
+      "opportunity_index": 2,
+      "arrival": 68.817,
+      "materials": [
+        0.324493,
+        0.25701,
+        0.179213
+      ]
+    },
+    {
+      "asteroid_id": 235,
+      "station_id": 12,
+      "opportunity_index": 2,
+      "arrival": 31.051,
+      "materials": [
+        0.467371,
+        0.512919,
+        0.552755
+      ]
+    },
+    {
+      "asteroid_id": 236,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 24.837,
+      "materials": [
+        0.436542,
+        0.428068,
+        0.419435
+      ]
+    },
+    {
+      "asteroid_id": 237,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 53.565,
+      "materials": [
+        0.323482,
+        0.156996,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 238,
+      "station_id": 1,
+      "opportunity_index": 1,
+      "arrival": 63.182,
+      "materials": [
+        0.414963,
+        0.346706,
+        0.269757
+      ]
+    },
+    {
+      "asteroid_id": 239,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 33.801,
+      "materials": [
+        0.356929,
+        0.388384,
+        0.416382
+      ]
+    },
+    {
+      "asteroid_id": 240,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 60.988,
+      "materials": [
+        0.242556,
+        0.001043,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 241,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 53.565,
+      "materials": [
+        0.297422,
+        0.111364,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 242,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 75.006,
+      "materials": [
+        0.363242,
+        0.3254,
+        0.28425
+      ]
+    },
+    {
+      "asteroid_id": 243,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 68.546,
+      "materials": [
+        0.402884,
+        0.310121,
+        0.20205
+      ]
+    },
+    {
+      "asteroid_id": 244,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 28.807,
+      "materials": [
+        0.411147,
+        0.401185,
+        0.390993
+      ]
+    },
+    {
+      "asteroid_id": 245,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 40.225,
+      "materials": [
+        0.270202,
+        0.04658,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 246,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 36.698,
+      "materials": [
+        0.528422,
+        0.596936,
+        0.652377
+      ]
+    },
+    {
+      "asteroid_id": 247,
+      "station_id": 9,
+      "opportunity_index": 2,
+      "arrival": 47.141,
+      "materials": [
+        0.492205,
+        0.501707,
+        0.511018
+      ]
+    },
+    {
+      "asteroid_id": 248,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 67.633,
+      "materials": [
+        0.501212,
+        0.517835,
+        0.533866
+      ]
+    },
+    {
+      "asteroid_id": 249,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 75.438,
+      "materials": [
+        0.475942,
+        0.459104,
+        0.441709
+      ]
+    },
+    {
+      "asteroid_id": 250,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 68.373,
+      "materials": [
+        0.402495,
+        0.416612,
+        0.430195
+      ]
+    },
+    {
+      "asteroid_id": 251,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 58.707,
+      "materials": [
+        0.298206,
+        0.312769,
+        0.326539
+      ]
+    },
+    {
+      "asteroid_id": 252,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 57.881,
+      "materials": [
+        0.361857,
+        0.387921,
+        0.411757
+      ]
+    },
+    {
+      "asteroid_id": 253,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 60.84,
+      "materials": [
+        0.373863,
+        0.357767,
+        0.341031
+      ]
+    },
+    {
+      "asteroid_id": 254,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 45.082,
+      "materials": [
+        0.355498,
+        0.298933,
+        0.235353
+      ]
+    },
+    {
+      "asteroid_id": 255,
+      "station_id": 8,
+      "opportunity_index": 5,
+      "arrival": 75.068,
+      "materials": [
+        0.456171,
+        0.491113,
+        0.522836
+      ]
+    },
+    {
+      "asteroid_id": 257,
+      "station_id": 8,
+      "opportunity_index": 1,
+      "arrival": 75.598,
+      "materials": [
+        0.304041,
+        0.116086,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 258,
+      "station_id": 6,
+      "opportunity_index": 3,
+      "arrival": 52.912,
+      "materials": [
+        0.272466,
+        0.181857,
+        0.071776
+      ]
+    },
+    {
+      "asteroid_id": 260,
+      "station_id": 6,
+      "opportunity_index": 1,
+      "arrival": 54.182,
+      "materials": [
+        0.320098,
+        0.311168,
+        0.302002
+      ]
+    },
+    {
+      "asteroid_id": 262,
+      "station_id": 2,
+      "opportunity_index": 1,
+      "arrival": 50.051,
+      "materials": [
+        0.384149,
+        0.41062,
+        0.434944
+      ]
+    },
+    {
+      "asteroid_id": 263,
+      "station_id": 7,
+      "opportunity_index": 2,
+      "arrival": 68.435,
+      "materials": [
+        0.365851,
+        0.391634,
+        0.415271
+      ]
+    },
+    {
+      "asteroid_id": 264,
+      "station_id": 2,
+      "opportunity_index": 2,
+      "arrival": 50.951,
+      "materials": [
+        0.394682,
+        0.435613,
+        0.470957
+      ]
+    },
+    {
+      "asteroid_id": 265,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 39.435,
+      "materials": [
+        0.417133,
+        0.438967,
+        0.459515
+      ]
+    },
+    {
+      "asteroid_id": 266,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 28.351,
+      "materials": [
+        0.496423,
+        0.517991,
+        0.538528
+      ]
+    },
+    {
+      "asteroid_id": 267,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 61.974,
+      "materials": [
+        0.286199,
+        0.046705,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 268,
+      "station_id": 3,
+      "opportunity_index": 2,
+      "arrival": 37.253,
+      "materials": [
+        0.45654,
+        0.421278,
+        0.383637
+      ]
+    },
+    {
+      "asteroid_id": 269,
+      "station_id": 3,
+      "opportunity_index": 2,
+      "arrival": 35.749,
+      "materials": [
+        0.40572,
+        0.433677,
+        0.459367
+      ]
+    },
+    {
+      "asteroid_id": 270,
+      "station_id": 6,
+      "opportunity_index": 1,
+      "arrival": 55.982,
+      "materials": [
+        0.376678,
+        0.23188,
+        0.052755
+      ]
+    },
+    {
+      "asteroid_id": 271,
+      "station_id": 8,
+      "opportunity_index": 3,
+      "arrival": 75.08,
+      "materials": [
+        0.444907,
+        0.434666,
+        0.4242
+      ]
+    },
+    {
+      "asteroid_id": 272,
+      "station_id": 5,
+      "opportunity_index": 1,
+      "arrival": 71.394,
+      "materials": [
+        0.418207,
+        0.391806,
+        0.363917
+      ]
+    },
+    {
+      "asteroid_id": 273,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 58.103,
+      "materials": [
+        0.391946,
+        0.281232,
+        0.149303
+      ]
+    },
+    {
+      "asteroid_id": 274,
+      "station_id": 2,
+      "opportunity_index": 1,
+      "arrival": 51.124,
+      "materials": [
+        0.35599,
+        0.365369,
+        0.374487
+      ]
+    },
+    {
+      "asteroid_id": 275,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 68.768,
+      "materials": [
+        0.399568,
+        0.36755,
+        0.333301
+      ]
+    },
+    {
+      "asteroid_id": 276,
+      "station_id": 1,
+      "opportunity_index": 2,
+      "arrival": 64.662,
+      "materials": [
+        0.375475,
+        0.339246,
+        0.30005
+      ]
+    },
+    {
+      "asteroid_id": 277,
+      "station_id": 5,
+      "opportunity_index": 1,
+      "arrival": 72.836,
+      "materials": [
+        0.385506,
+        0.429498,
+        0.466608
+      ]
+    },
+    {
+      "asteroid_id": 278,
+      "station_id": 9,
+      "opportunity_index": 0,
+      "arrival": 47.265,
+      "materials": [
+        0.37249,
+        0.34846,
+        0.323048
+      ]
+    },
+    {
+      "asteroid_id": 279,
+      "station_id": 6,
+      "opportunity_index": 1,
+      "arrival": 54.872,
+      "materials": [
+        0.359969,
+        0.31734,
+        0.270558
+      ]
+    },
+    {
+      "asteroid_id": 280,
+      "station_id": 8,
+      "opportunity_index": 3,
+      "arrival": 76.153,
+      "materials": [
+        0.308002,
+        0.204036,
+        0.077498
+      ]
+    },
+    {
+      "asteroid_id": 281,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 49.743,
+      "materials": [
+        0.316978,
+        0.119859,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 282,
+      "station_id": 4,
+      "opportunity_index": 0,
+      "arrival": 39.386,
+      "materials": [
+        0.384629,
+        0.422359,
+        0.455317
+      ]
+    },
+    {
+      "asteroid_id": 283,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 65.081,
+      "materials": [
+        0.423572,
+        0.403679,
+        0.382928
+      ]
+    },
+    {
+      "asteroid_id": 285,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 66.055,
+      "materials": [
+        0.373188,
+        0.356636,
+        0.339408
+      ]
+    },
+    {
+      "asteroid_id": 286,
+      "station_id": 10,
+      "opportunity_index": 2,
+      "arrival": 61.16,
+      "materials": [
+        0.381107,
+        0.309969,
+        0.228826
+      ]
+    },
+    {
+      "asteroid_id": 287,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 30.916,
+      "materials": [
+        0.334772,
+        0.138679,
+        0.0
+      ]
+    },
+    {
+      "asteroid_id": 288,
+      "station_id": 10,
+      "opportunity_index": 1,
+      "arrival": 62.06,
+      "materials": [
+        0.35549,
+        0.299558,
+        0.236752
+      ]
+    },
+    {
+      "asteroid_id": 290,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 40.952,
+      "materials": [
+        0.443113,
+        0.470431,
+        0.495808
+      ]
+    },
+    {
+      "asteroid_id": 291,
+      "station_id": 9,
+      "opportunity_index": 1,
+      "arrival": 44.774,
+      "materials": [
+        0.247539,
+        0.251297,
+        0.254996
+      ]
+    },
+    {
+      "asteroid_id": 292,
+      "station_id": 8,
+      "opportunity_index": 1,
+      "arrival": 75.512,
+      "materials": [
+        0.354591,
+        0.266975,
+        0.164123
+      ]
+    },
+    {
+      "asteroid_id": 293,
+      "station_id": 2,
+      "opportunity_index": 2,
+      "arrival": 50.914,
+      "materials": [
+        0.494826,
+        0.516774,
+        0.537649
+      ]
+    },
+    {
+      "asteroid_id": 294,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 68.583,
+      "materials": [
+        0.299983,
+        0.299358,
+        0.298733
+      ]
+    },
+    {
+      "asteroid_id": 295,
+      "station_id": 6,
+      "opportunity_index": 1,
+      "arrival": 55.785,
+      "materials": [
+        0.324093,
+        0.21872,
+        0.091053
+      ]
+    },
+    {
+      "asteroid_id": 296,
+      "station_id": 4,
+      "opportunity_index": 2,
+      "arrival": 39.805,
+      "materials": [
+        0.402456,
+        0.441935,
+        0.47642
+      ]
+    },
+    {
+      "asteroid_id": 297,
+      "station_id": 3,
+      "opportunity_index": 2,
+      "arrival": 36.994,
+      "materials": [
+        0.468682,
+        0.517853,
+        0.560204
+      ]
+    },
+    {
+      "asteroid_id": 298,
+      "station_id": 8,
+      "opportunity_index": 0,
+      "arrival": 77.201,
+      "materials": [
+        0.360776,
+        0.32093,
+        0.277424
+      ]
+    },
+    {
+      "asteroid_id": 299,
+      "station_id": 7,
+      "opportunity_index": 0,
+      "arrival": 68.817,
+      "materials": [
+        0.430543,
+        0.445235,
+        0.459386
+      ]
+    },
+    {
+      "asteroid_id": 300,
+      "station_id": 1,
+      "opportunity_index": 0,
+      "arrival": 64.169,
+      "materials": [
+        0.464221,
+        0.443026,
+        0.420941
+      ]
+    },
+    {
+      "asteroid_id": 301,
+      "station_id": 2,
+      "opportunity_index": 2,
+      "arrival": 51.198,
+      "materials": [
+        0.513948,
+        0.541295,
+        0.567001
+      ]
+    },
+    {
+      "asteroid_id": 302,
+      "station_id": 5,
+      "opportunity_index": 1,
+      "arrival": 73.724,
+      "materials": [
+        0.494044,
+        0.505583,
+        0.516839
+      ]
+    },
+    {
+      "asteroid_id": 303,
+      "station_id": 10,
+      "opportunity_index": 0,
+      "arrival": 58.3,
+      "materials": [
+        0.455884,
+        0.447034,
+        0.438019
+      ]
+    },
+    {
+      "asteroid_id": 304,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 33.801,
+      "materials": [
+        0.576962,
+        0.644055,
+        0.700354
+      ]
+    },
+    {
+      "asteroid_id": 305,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 55.501,
+      "materials": [
+        0.468451,
+        0.457668,
+        0.446648
+      ]
+    },
+    {
+      "asteroid_id": 306,
+      "station_id": 5,
+      "opportunity_index": 1,
+      "arrival": 72.91,
+      "materials": [
+        0.31422,
+        0.331749,
+        0.348167
+      ]
+    },
+    {
+      "asteroid_id": 307,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 67.707,
+      "materials": [
+        0.349305,
+        0.215971,
+        0.051175
+      ]
+    },
+    {
+      "asteroid_id": 308,
+      "station_id": 6,
+      "opportunity_index": 0,
+      "arrival": 56.327,
+      "materials": [
+        0.455447,
+        0.419611,
+        0.381318
+      ]
+    },
+    {
+      "asteroid_id": 309,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 23.308,
+      "materials": [
+        0.530058,
+        0.599737,
+        0.655812
+      ]
+    },
+    {
+      "asteroid_id": 310,
+      "station_id": 1,
+      "opportunity_index": 4,
+      "arrival": 65.883,
+      "materials": [
+        0.497013,
+        0.542842,
+        0.583331
+      ]
+    },
+    {
+      "asteroid_id": 311,
+      "station_id": 1,
+      "opportunity_index": 5,
+      "arrival": 66.006,
+      "materials": [
+        0.486887,
+        0.543243,
+        0.590596
+      ]
+    },
+    {
+      "asteroid_id": 312,
+      "station_id": 3,
+      "opportunity_index": 1,
+      "arrival": 36.427,
+      "materials": [
+        0.455744,
+        0.505964,
+        0.548716
+      ]
+    },
+    {
+      "asteroid_id": 313,
+      "station_id": 9,
+      "opportunity_index": 1,
+      "arrival": 45.798,
+      "materials": [
+        0.384969,
+        0.352432,
+        0.317519
+      ]
+    },
+    {
+      "asteroid_id": 314,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 22.236,
+      "materials": [
+        0.315723,
+        0.337229,
+        0.357015
+      ]
+    },
+    {
+      "asteroid_id": 315,
+      "station_id": 4,
+      "opportunity_index": 1,
+      "arrival": 39.756,
+      "materials": [
+        0.572548,
+        0.648815,
+        0.709853
+      ]
+    },
+    {
+      "asteroid_id": 316,
+      "station_id": 7,
+      "opportunity_index": 2,
+      "arrival": 68.953,
+      "materials": [
+        0.586298,
+        0.665396,
+        0.72835
+      ]
+    },
+    {
+      "asteroid_id": 317,
+      "station_id": 7,
+      "opportunity_index": 2,
+      "arrival": 67.966,
+      "materials": [
+        0.333427,
+        0.307193,
+        0.279159
+      ]
+    },
+    {
+      "asteroid_id": 318,
+      "station_id": 8,
+      "opportunity_index": 5,
+      "arrival": 75.82,
+      "materials": [
+        0.307664,
+        0.308049,
+        0.308433
+      ]
+    },
+    {
+      "asteroid_id": 319,
+      "station_id": 2,
+      "opportunity_index": 0,
+      "arrival": 48.991,
+      "materials": [
+        0.56769,
+        0.626216,
+        0.676819
+      ]
+    },
+    {
+      "asteroid_id": 320,
+      "station_id": 11,
+      "opportunity_index": 1,
+      "arrival": 24.085,
+      "materials": [
+        0.467673,
+        0.487564,
+        0.506527
+      ]
+    },
+    {
+      "asteroid_id": 321,
+      "station_id": 12,
+      "opportunity_index": 0,
+      "arrival": 32.765,
+      "materials": [
+        0.463789,
+        0.503366,
+        0.538768
+      ]
+    },
+    {
+      "asteroid_id": 322,
+      "station_id": 2,
+      "opportunity_index": 3,
+      "arrival": 50.705,
+      "materials": [
+        0.476265,
+        0.475273,
+        0.47428
+      ]
+    },
+    {
+      "asteroid_id": 323,
+      "station_id": 9,
+      "opportunity_index": 2,
+      "arrival": 45.144,
+      "materials": [
+        0.462345,
+        0.473143,
+        0.483677
+      ]
+    },
+    {
+      "asteroid_id": 325,
+      "station_id": 10,
+      "opportunity_index": 2,
+      "arrival": 61.123,
+      "materials": [
+        0.494677,
+        0.554022,
+        0.603359
+      ]
+    },
+    {
+      "asteroid_id": 326,
+      "station_id": 4,
+      "opportunity_index": 2,
+      "arrival": 39.941,
+      "materials": [
+        0.394669,
+        0.427221,
+        0.456486
+      ]
+    },
+    {
+      "asteroid_id": 327,
+      "station_id": 5,
+      "opportunity_index": 0,
+      "arrival": 72.726,
+      "materials": [
+        0.555497,
+        0.604833,
+        0.648694
+      ]
+    },
+    {
+      "asteroid_id": 328,
+      "station_id": 9,
+      "opportunity_index": 2,
+      "arrival": 45.44,
+      "materials": [
+        0.433727,
+        0.479491,
+        0.518856
+      ]
+    },
+    {
+      "asteroid_id": 329,
+      "station_id": 5,
+      "opportunity_index": 2,
+      "arrival": 72.208,
+      "materials": [
+        0.506004,
+        0.560295,
+        0.606814
+      ]
+    },
+    {
+      "asteroid_id": 330,
+      "station_id": 12,
+      "opportunity_index": 1,
+      "arrival": 31.569,
+      "materials": [
+        0.566847,
+        0.631533,
+        0.686099
+      ]
+    },
+    {
+      "asteroid_id": 331,
+      "station_id": 2,
+      "opportunity_index": 1,
+      "arrival": 49.225,
+      "materials": [
+        0.355634,
+        0.408823,
+        0.448798
+      ]
+    },
+    {
+      "asteroid_id": 332,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 69.594,
+      "materials": [
+        0.494771,
+        0.549573,
+        0.596166
+      ]
+    },
+    {
+      "asteroid_id": 333,
+      "station_id": 6,
+      "opportunity_index": 3,
+      "arrival": 53.331,
+      "materials": [
+        0.490589,
+        0.545757,
+        0.592478
+      ]
+    },
+    {
+      "asteroid_id": 334,
+      "station_id": 8,
+      "opportunity_index": 5,
+      "arrival": 75.524,
+      "materials": [
+        0.513276,
+        0.588883,
+        0.646293
+      ]
+    },
+    {
+      "asteroid_id": 335,
+      "station_id": 3,
+      "opportunity_index": 0,
+      "arrival": 36.452,
+      "materials": [
+        0.514382,
+        0.551034,
+        0.584593
+      ]
+    },
+    {
+      "asteroid_id": 336,
+      "station_id": 7,
+      "opportunity_index": 1,
+      "arrival": 69.717,
+      "materials": [
+        0.491968,
+        0.542687,
+        0.58654
+      ]
+    },
+    {
+      "asteroid_id": 337,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 21.089,
+      "materials": [
+        0.553285,
+        0.633466,
+        0.69497
+      ]
+    },
+    {
+      "asteroid_id": 338,
+      "station_id": 6,
+      "opportunity_index": 4,
+      "arrival": 53.516,
+      "materials": [
+        0.485114,
+        0.537163,
+        0.581762
+      ]
+    },
+    {
+      "asteroid_id": 339,
+      "station_id": 8,
+      "opportunity_index": 4,
+      "arrival": 75.13,
+      "materials": [
+        0.533882,
+        0.603347,
+        0.65948
+      ]
+    },
+    {
+      "asteroid_id": 340,
+      "station_id": 11,
+      "opportunity_index": 0,
+      "arrival": 17.908,
+      "materials": [
+        0.483331,
+        0.540052,
+        0.587522
+      ]
+    }
+  ],
+  "method": "struktura_934_hint_01",
+  "score": 9.285194,
+  "delivery_count": 315,
+  "minimum_gap_days": 1
+}
