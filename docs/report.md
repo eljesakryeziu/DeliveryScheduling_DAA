@@ -222,6 +222,7 @@ Për secilin grup raportohen numri i provave të përfunduara,
 mesatarja dhe devijimi standard i `M_min` dhe i kohës së ekzekutimit.
 Rezultati 8.341739 vjen nga një ekzekutim i veçantë me modelin
 e bashkuar, kërkimin mbi kufijtë e dritareve dhe LNS.
+
 ## 5. Verifikimi dhe riprodhimi
 
 Oraret e ruajtura u kontrolluan lokalisht kundrejt datasetit. U verifikua që secila dërgesë ekziston në dataset, çdo asteroid përdoret më së shumti një herë dhe çdo mbërritje bie brenda dritares së stacionit të vet. Pikët u rillogaritën nga sasitë e materialeve. Për dy oraret kryesore u verifikua edhe hapësira prej së paku një dite mes dritareve. Pikët e raportuara vijnë nga verifikimi lokal. Evaluatori zyrtar i ESA Optimize verifikoi
@@ -230,18 +231,28 @@ Oraret e ruajtura u kontrolluan lokalisht kundrejt datasetit. U verifikua që se
 të kufijve dhe të katër kufizimeve. Pikët zyrtare përputhen me
 llogaritjen lokale me `float32` brenda tolerancës `1e-9`.
 
-Nga dosja kryesore e projektit:
+Nga dosja kryesore, këto komanda kontrollojnë orarin dhe vektorin
+e ruajtur. Udhëzimet për evaluatorin janë në [README](../README.md).
 
 ```powershell
-python -m pip install ortools matplotlib
-python src/main.py
-$env:PYTHONPATH = (Resolve-Path ./src).Path
-python -m delivery esa-score
-python -m delivery solve-340 --overlap
-python src/plot_results.py
+python -m pytest -q
+python src/validate_schedule.py runs/lns_next.json
+python src/export_submission.py runs/lns_next.json --output results/esa_submission_check.json --check
 ```
 
-`python -m delivery esa-score` lexon dritaret nga `schedule_max_long.json`, orari i ruajtur me 323 dërgesa, dhe shkruan `schedule_esa_score_fixed_windows.json`. `plot_results.py` lexon oraret e ruajtura dhe gjeneron grafikën krahasuese.
+Rezultati më i mirë u gjet në tri etapa. Modeli i bashkuar dha
+8.288294 me seed 42, 8 worker-a dhe limit 600 sekonda. Kërkimi mbi
+kufijtë e dritareve e rriti në 8.337907 dhe LNS e rriti në
+8.341739. Të dyja etapat pasuese përdorën nga 8 tentativa, seed 42
+dhe limit 5 sekonda për tentativë.
+
+## 6. Kufizimet
+
+Rezultatet me limit kohe mund të ndryshojnë sipas kompjuterit,
+veçanërisht kur CP-SAT përdor disa worker-a. Vlera 8.341739
+është rezultati më i mirë i gjetur në provat e ruajtura.
+Kufijtë e sipërm tregojnë hapësirën që mbetet deri te optimumi.
+Eksperimenti me mbivendosje vlerëson një model të relaksuar.
 
 ## Burimi
 
