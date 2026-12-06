@@ -14,7 +14,7 @@ def test_best_schedule_passes_official_esa_evaluator(tmp_path):
             sys.executable,
             "-B",
             "src/export_submission.py",
-            "runs/lns_next.json",
+            "runs/improve/best_8.792028.json",
             "--output",
             str(output),
             "--check",
