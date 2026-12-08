@@ -55,9 +55,9 @@ def main():
     args = parser.parse_args()
 
     official = schedule_page(
-        "runs/lns_next.json",
-        "Orari i verifikuar nga ESA",
-        "Ky orar kaloi kontrollin zyrtar. Pikëzimi zyrtar është 8.341739654541.",
+        "runs/improve/best_9.431701.json",
+        "Orari më i mirë",
+        "Kontrolluar lokalisht me evaluatorin zyrtar të ESA-s. Fitness −9.431701660156.",
     )
     experiment = schedule_page(
         "schedule_340_overlap.json",

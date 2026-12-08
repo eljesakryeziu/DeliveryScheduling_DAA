@@ -8,8 +8,8 @@ Data: 8.12.2026
 Projekti planifikon dërgesat e asteroidëve në 12 stacione dhe
 maksimizon `M_min`, totalin më të vogël ndër çiftet stacion–material.
 U zbatuan Greedy, kërkimi lokal dhe CP-SAT. Orari më i mirë i gjetur
-cakton 307 nga 340 asteroidë. Evaluatori zyrtar i ESA-s e verifikoi
-vektorin dhe dha `M_min = 8.341739654541`. Optimumi global mbetet
+cakton 308 nga 340 asteroidë. Me evaluatorin zyrtar të ESA-s, të
+ekzekutuar lokalisht, u mat `M_min = 9.431701660156`. Optimumi global mbetet
 i paprovuar.
 
 ## 1. Përshkrimi i problemit
@@ -181,14 +181,15 @@ sipërm që përputhet me pikëzimin e orarit.
 | CP-SAT që maksimizon pikët me dritare fikse | 319/340 | 12/12 | 6.085146 |
 | Eksperiment ku dritaret mund të mbivendosen (i pavlefshëm sipas rregullave ESA) | 340/340 | 12/12 | 9.368590 |
 | CP-SAT me dritare të ndryshueshme, optimizim të kufijve dhe LNS | 307/340 | 12/12 | 8.341739 |
+| Orari final pas kërkimit strukturor dhe rafinimit me CP-SAT | 308/340 | 12/12 | 9.431701 |
 
 Me të njëjtat dritare, optimizimi i caktimeve rriti `M_min` me 0.037090 edhe pse orari përdori katër asteroidë më pak. Solveri dha statusin `FEASIBLE` dhe një kufi të sipërm prej 6.110350 për ato dritare.Rezultati 6.085146 i përket provës me dritare fikse. Rezultati më i mirë i
-gjetur për modelin kryesor është 8.341739, me 307 dërgesa në 12 stacione.
+gjetur për modelin kryesor është 9.431701, me 308 dërgesa në 12 stacione.
 Optimumi global mbetet i paprovuar.
 
 Provat që kërkuan 340 dërgesa pa mbivendosje dhanë `INFEASIBLE` për
 modelet e testuara. Orari me 323 dërgesa është ai me më së shumti
-dërgesa ndër oraret e gjetura me kufizimet kryesore. Orari me 307
+dërgesa ndër oraret e gjetura me kufizimet kryesore. Orari me 308
 dërgesa ka pikëzimin më të lartë, sepse objektivi është `M_min`.
 
 Rezultati eksperimental me 340 dërgesa dhe `M_min = 9.368590`
@@ -225,31 +226,36 @@ e bashkuar, kërkimin mbi kufijtë e dritareve dhe LNS.
 
 ## 5. Verifikimi dhe riprodhimi
 
-Oraret e ruajtura u kontrolluan lokalisht kundrejt datasetit. U verifikua që secila dërgesë ekziston në dataset, çdo asteroid përdoret më së shumti një herë dhe çdo mbërritje bie brenda dritares së stacionit të vet. Pikët u rillogaritën nga sasitë e materialeve. Për dy oraret kryesore u verifikua edhe hapësira prej së paku një dite mes dritareve. Pikët e raportuara vijnë nga verifikimi lokal. Evaluatori zyrtar i ESA Optimize verifikoi
-[vektorin me 1 044 vlera](../results/esa_submission.json) dhe dha
-`M_min = 8.341739654541`. Vektori kaloi kontrollin e dimensionit,
-të kufijve dhe të katër kufizimeve. Pikët zyrtare përputhen me
-llogaritjen lokale me `float32` brenda tolerancës `1e-9`.
+Orari final u kontrollua lokalisht me validatorin e projektit dhe me
+evaluatorin zyrtar të ESA-s. [Vektori me 1 044 vlera](../results/esa_submission.json)
+dha `M_min = 9.431701660156` dhe fitness `−9.431701660156`. Kufizimet
+dolën `0, 0, -0.01100003719329834, 0`. Hapësira minimale mes
+dritareve është 1.011 ditë dhe mbërritjet janë brenda horizontit 0–80 ditë.
 
 Nga dosja kryesore, këto komanda kontrollojnë orarin dhe vektorin
 e ruajtur. Udhëzimet për evaluatorin janë në [README](../README.md).
 
 ```powershell
 python -m pytest -q
-python src/validate_schedule.py runs/lns_next.json
-python src/export_submission.py runs/lns_next.json --output results/esa_submission_check.json --check
+python src/validate_schedule.py runs/improve/best_9.431701.json
+python src/export_submission.py runs/improve/best_9.431701.json --output results/esa_submission_check.json --check
 ```
 
-Rezultati më i mirë u gjet në tri etapa. Modeli i bashkuar dha
+Rezultati historik 8.341739 u gjet në tri etapa. Modeli i bashkuar dha
 8.288294 me seed 42, 8 worker-a dhe limit 600 sekonda. Kërkimi mbi
 kufijtë e dritareve e rriti në 8.337907 dhe LNS e rriti në
 8.341739. Të dyja etapat pasuese përdorën nga 8 tentativa, seed 42
 dhe limit 5 sekonda për tentativë.
 
+Kërkimi strukturor përdori kufijtë LP për të përzgjedhur dritaret dhe
+CP-SAT për t’i rafinuar. Prova përfundimtare me modelin e bashkuar,
+me seed 509 dhe 8 worker-a, e rriti rezultatin nga 9.431378 në
+9.431701 për 905.04 sekonda.
+
 ## 6. Kufizimet
 
 Rezultatet me limit kohe mund të ndryshojnë sipas kompjuterit,
-veçanërisht kur CP-SAT përdor disa worker-a. Vlera 8.341739
+veçanërisht kur CP-SAT përdor disa worker-a. Vlera 9.431701
 është rezultati më i mirë i gjetur në provat e ruajtura.
 Kufijtë e sipërm tregojnë hapësirën që mbetet deri te optimumi.
 Eksperimenti me mbivendosje vlerëson një model të relaksuar.

@@ -1,4 +1,5 @@
 """Draw the original-model schedule and its arrival times."""
+
 from collections import defaultdict
 from pathlib import Path
 
@@ -29,10 +30,17 @@ def main():
     ax.set_yticks(range(len(windows)), [f"Stacioni {w['station_id']}" for w in windows])
     ax.invert_yaxis()
     ax.set_xlabel("Koha e mbërritjes (ditë)")
-    ax.set_title(f"Dritaret aktive dhe mbërritjet | {count} dërgesa | M_min = {score:.6f}")
+    ax.set_title(
+        f"Dritaret aktive dhe mbërritjet | {count} dërgesa | M_min = {score:.6f}"
+    )
     ax.set_axisbelow(True)
     ax.grid(axis="x", alpha=0.2)
-    fig.text(0.5, 0.025, "Shiriti: dritarja aktive. Pika: mbërritja e një asteroidi.", ha="center")
+    fig.text(
+        0.5,
+        0.025,
+        "Shiriti: dritarja aktive. Pika: mbërritja e një asteroidi.",
+        ha="center",
+    )
     fig.tight_layout(rect=(0, 0.06, 1, 1))
     target = root / "grafikat" / "orari_kohor.png"
     target.parent.mkdir(exist_ok=True)
@@ -43,4 +51,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

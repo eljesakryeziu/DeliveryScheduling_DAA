@@ -73,6 +73,7 @@ Prova të ruajtura veçmas:
 | Orari | Dërgesa | `M_min` | Gjendja |
 |---|---:|---:|---|
 | [Modeli i bashkuar](runs/joint_best.json) | 302/340 | 8.288294 | `FEASIBLE`, i verifikuar nga evuluatori ESA |
+| [Orari final](runs/improve/best_9.431701.json) | 308/340 | 9.431701 | Kontrolluar lokalisht me evaluatorin zyrtar |
 | [Modeli i bashkuar, pastaj kufijtë dhe LNS](runs/lns_next.json) | 307/340 | 8.341739 | I verifikuar lokalisht |
 | [Eksperimenti me mbivendosje](schedule_340_overlap.json) | 340/340 | 9.368590 | JO I VLEFSHËM për modelin kryesor |
 
@@ -111,7 +112,9 @@ python src/improve_schedule.py --method lns --input runs/boundary_repro.json --o
 python src/validate_schedule.py runs/lns_repro.json
 ```
 
-Orari i verifikuar i dorëzimit është [`runs/lns_next.json`](runs/lns_next.json).
+Orari i dorëzimit është [`runs/improve/best_9.431701.json`](runs/improve/best_9.431701.json).
+
+Hape dashboard-in me `python src/run_project.py`.
 
 ## Testet dhe verifikimi lokal
 
@@ -120,7 +123,7 @@ Pas instalimit, komandat janë të njëjta në PowerShell dhe Linux:
 ```bash
 python -m pytest -q
 python src/validate_schedule.py results/cp_sat.json
-python src/validate_schedule.py runs/lns_next.json
+python src/validate_schedule.py runs/improve/best_9.431701.json
 ```
 
 Testet mbulojnë pikëzimin, oraret e ruajtura, rastet e pavlefshme dhe një
@@ -131,17 +134,19 @@ përdor `python src/validate_schedule.py schedule_340_overlap.json --allow-overl
 
 ## Eksporti lokal dhe dorëzimi në ESA Optimize
 
-Orari më i mirë i ruajtur, [`runs/lns_next.json`](runs/lns_next.json),
-cakton 307 nga 340 asteroidë në 12 stacione. Vektori përmban
-1 044 vlera, duke përfshirë 33 asteroidët e pacaktuar.
+Orari më i mirë i ruajtur, [`runs/improve/best_9.431701.json`](runs/improve/best_9.431701.json),
+cakton 308 nga 340 asteroidë në 12 stacione. Vektori përmban
+1 044 vlera, duke përfshirë 32 asteroidët e pacaktuar.
 
 - [`results/esa_submission.json`](results/esa_submission.json) — vektori i verifikuar.
-- `M_min` lokal (Decimal) — `8.341739`.
-- `M_min` nga evaluatori zyrtar — `8.341739654541`.
+- `M_min` lokal (Decimal) — `9.431701`.
+- `M_min` nga evaluatori zyrtar i ekzekutuar lokalisht — `9.431701660156`.
+- Fitness — `−9.431701660156`.
+- Hapësira minimale ndërmjet dritareve — `1.011` ditë.
 - Kufizimet e kthyera nga evaluatori — `0, 0, -0.01100003719329834, 0`.
 
 Pikëzimi lokal me `float32` përputhet me evaluatorin brenda tolerancës
-`1e-9`. Dallimi ndaj pikëzimit me `Decimal` është `6.545e-7`.
+`1e-9`. Dallimi ndaj pikëzimit me `Decimal` është `6.602e-7`.
 
 Për ta riprodhuar eksportin, vendose skedarin e evaluatorit të lidhur te
 [faqja zyrtare e problemit](https://optimize.esa.int/challenge/spoc-delivery-scheduling/p/delivery-scheduling)
@@ -150,7 +155,7 @@ në rrënjën e projektit me emrin
 Pastaj ekzekuto nga dosja kryesore:
 
 ```powershell
-python src/export_submission.py runs/lns_next.json --output results/esa_submission_check.json --check
+python src/export_submission.py runs/improve/best_9.431701.json --output results/esa_submission_check.json --check
 python -m pytest tests/test_esa_submission.py -q
 ```
 
