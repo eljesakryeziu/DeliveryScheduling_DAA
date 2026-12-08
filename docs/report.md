@@ -185,6 +185,8 @@ sipërm që përputhet me pikëzimin e orarit.
 
 Me të njëjtat dritare, optimizimi i caktimeve rriti `M_min` me 0.037090 edhe pse orari përdori katër asteroidë më pak. Solveri dha statusin `FEASIBLE` dhe një kufi të sipërm prej 6.110350 për ato dritare.Rezultati 6.085146 i përket provës me dritare fikse. Rezultati më i mirë i
 gjetur për modelin kryesor është 9.431701, me 308 dërgesa në 12 stacione.
+Rezultati erdhi nga kërkimi strukturor dhe rafinimi me CP-SAT i
+[skripteve të arkivuara](../src/search/archive/), të ndjekura nga modeli i bashkuar.
 Optimumi global mbetet i paprovuar.
 
 Provat që kërkuan 340 dërgesa pa mbivendosje dhanë `INFEASIBLE` për
@@ -201,14 +203,14 @@ pavlefshëm sipas rregullit të mosmbivendosjes dhe pikëzimi i tij
 
 ### Kufijtë e sipërm
 
-Krahasimi përdor pikëzimin lokal `M_min = 8.341739`. Hendeku
+Krahasimi përdor pikëzimin lokal `M_min = 9.431701`. Hendeku
 relativ llogaritet si `(kufiri − rezultati) / kufiri × 100`.
 
 | Kufiri | Vlera | Hendeku absolut | Hendeku relativ |
 | --- | ---: | ---: | ---: |
-| Analitik, pa dritare | 11.887547 | 3.545808 | 29.8279% |
-| Relaksimi LP i modelit të bashkuar | 11.879012 | 3.537273 | 29.7775% |
-| Kufiri i raportuar nga CP-SAT | 11.873931 | 3.532192 | 29.7475% |
+| Analitik, pa dritare | 11.887547 | 2.455846 | 20.66% |
+| Relaksimi LP i modelit të bashkuar | 11.879012 | 2.447311 | 20.60% |
+| Kufiri i raportuar nga CP-SAT | 11.873931 | 2.442230 | 20.57% |
 
 Kufiri analitik përdor shumën e maksimumeve individuale për secilin
 material dhe e ndan me 12. Relaksimi LP u lejon variablave të
@@ -257,7 +259,7 @@ me seed 509 dhe 8 worker-a, e rriti rezultatin nga 9.431378 në
 Rezultatet me limit kohe mund të ndryshojnë sipas kompjuterit,
 veçanërisht kur CP-SAT përdor disa worker-a. Vlera 9.431701
 është rezultati më i mirë i gjetur në provat e ruajtura.
-Kufijtë e sipërm tregojnë hapësirën që mbetet deri te optimumi.
+Kufijtë janë të dobët. Kufiri LP është pothuajse i njëjtë me atë analitik dhe optimumi mbetet i panjohur.
 Eksperimenti me mbivendosje vlerëson një model të relaksuar.
 
 ## Burimi

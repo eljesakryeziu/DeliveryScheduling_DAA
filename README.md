@@ -57,7 +57,19 @@ të rastësishme provohen para kërkimit lokal.
 
 ## Rezultatet
 
-Rrjedha e shpejtë e lexuar nga [`results/summary.csv`](results/summary.csv):
+### Oraret e ruajtura
+
+| Orari | Dërgesa | `M_min` | Gjendja |
+|---|---:|---:|---|
+| [Orari final](runs/improve/best_9.431701.json) | 308/340 | 9.431701 | Kontrolluar lokalisht me evaluatorin zyrtar të ESA-s |
+| [Modeli i bashkuar](runs/joint_best.json) | 302/340 | 8.288294 | `FEASIBLE`, validuar me validatorin e projektit |
+| [Modeli i bashkuar, pastaj kufijtë dhe LNS](runs/lns_next.json) | 307/340 | 8.341739 | Kontrolluar lokalisht me evaluatorin zyrtar të ESA-s |
+| [Eksperimenti me mbivendosje](schedule_340_overlap.json) | 340/340 | 9.368590 | JO I VLEFSHËM për modelin kryesor |
+
+
+### Demonstrimi i shpejtë
+
+Rezultatet e demonstrimit lexohen nga [`results/summary.csv`](results/summary.csv):
 
 | Metoda | Dërgesa | `M_min` | Statusi | Koha e matur (s) |
 |---|---:|---:|---|---:|
@@ -67,15 +79,6 @@ Rrjedha e shpejtë e lexuar nga [`results/summary.csv`](results/summary.csv):
 
 `OPTIMAL` vlen për dritaret që mori CP-SAT nga kërkimi lokal.
 [Grafika e rrjedhës së shpejtë](results/comparison.png) përdor këto orare.
-
-Prova të ruajtura veçmas:
-
-| Orari | Dërgesa | `M_min` | Gjendja |
-|---|---:|---:|---|
-| [Modeli i bashkuar](runs/joint_best.json) | 302/340 | 8.288294 | `FEASIBLE`, i verifikuar nga evuluatori ESA |
-| [Orari final](runs/improve/best_9.431701.json) | 308/340 | 9.431701 | Kontrolluar lokalisht me evaluatorin zyrtar |
-| [Modeli i bashkuar, pastaj kufijtë dhe LNS](runs/lns_next.json) | 307/340 | 8.341739 | I verifikuar lokalisht |
-| [Eksperimenti me mbivendosje](schedule_340_overlap.json) | 340/340 | 9.368590 | JO I VLEFSHËM për modelin kryesor |
 
 ## Kohët e pritura dhe provat e gjata
 
@@ -101,7 +104,9 @@ Për kufijtë e sipërm përdor `python src/compute_bounds.py`.
 
 ## Si u gjet orari më i mirë
 
-Komandat përdorin parametrat e ruajtur të provës dhe shkruajnë
+Rezultati 9.431701 erdhi nga ekzekutime të gjata të [skripteve të arkivuara](src/search/archive/), me kërkim strukturor dhe rafinim CP-SAT, të ndjekura nga prova përfundimtare e modelit të bashkuar. Hapat dhe provat e ruajtura shpjegohen në [raport](docs/report.md).
+
+Komandat më poshtë përshkruajnë pikënisjen historike nga 6.085146 deri te prova 8.341739. Ato përdorin parametrat e ruajtur dhe shkruajnë
 në skedarë të rinj. Kërkimi me 8 worker-a mund të japë një
 rezultat tjetër brenda të njëjtit limit kohor.
 
@@ -115,6 +120,19 @@ python src/validate_schedule.py runs/lns_repro.json
 Orari i dorëzimit është [`runs/improve/best_9.431701.json`](runs/improve/best_9.431701.json).
 
 Hape dashboard-in me `python src/run_project.py`.
+
+## Si mund ta kontrollojë profesori në 5 minuta
+
+Pas instalimit me `python -m pip install -r requirements.txt`,
+ekzekuto nga rrënja e repos:
+
+```powershell
+python -m pytest -q
+python src/validate_schedule.py runs/improve/best_9.431701.json
+python src/export_submission.py runs/improve/best_9.431701.json --output results/esa_submission_check.json --check
+```
+
+Për një kontroll të përsëritur, zgjidh emër të ri për daljen e eksportit.
 
 ## Testet dhe verifikimi lokal
 
